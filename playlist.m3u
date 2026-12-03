@@ -34,6 +34,90 @@ http://45.224.97.181:9999/RTU/index.m3u8
 #EXTINF:-1 tvg-id="MajestadTelevision.ec@SD" tvg-logo="https://i.imgur.com/d1GWRnm.png" group-title="Ecuador",Majestad Televisión
 https://videoserver.tmcreativos.com:19360/majestadtv/majestadtv.m3u8
 
+
+#EXTINF:-1 tvg-id="Evento1" tvg-logo="https://raw.githubusercontent.com/ProNeet-27/tv-logo/main/Ligacokombiabetplay.png" group-title="Eventos",Once Caldas vs Independiente Medellín | Liga BetPlay
+http://74.208.164.185:8081/evento/1.m3u8
+#EXTINF:-1 tvg-id="Evento2" tvg-logo="https://raw.githubusercontent.com/ProNeet-27/tv-logo/main/Copa%20argentina.png" group-title="Eventos",Boca Juniors vs Platense | Copa Argentina
+http://74.208.164.185:8081/evento/2.m3u8
+#EXTINF:-1 tvg-id="Evento3" tvg-logo="https://raw.githubusercontent.com/ProNeet-27/tv-logo/main/Brasileirao.png" group-title="Eventos",Bahia vs Atlético Mineiro | Brasileirão
+http://74.208.164.185:8081/evento/3.m3u8
+#EXTINF:-1 tvg-id="Evento4" tvg-logo="https://raw.githubusercontent.com/ProNeet-27/tv-logo/main/Brasileirao.png" group-title="Eventos",Red Bull Bragantino vs Fluminense | Brasileirão
+http://74.208.164.185:8081/evento/4.m3u8
+#EXTINF:-1 tvg-id="Evento5" tvg-logo="https://raw.githubusercontent.com/ProNeet-27/tv-logo/main/Brasileirao.png" group-title="Eventos",Flamengo vs Chapecoense | Brasileirão
+http://74.208.164.185:8081/evento/5.m3u8
+#EXTINF:-1 tvg-id="Evento6" tvg-logo="https://raw.githubusercontent.com/ProNeet-27/tv-logo/main/Brasileirao.png" group-title="Eventos",Grêmio vs Mirassol | Brasileirão
+http://74.208.164.185:8081/evento/6.m3u8
+#EXTINF:-1 tvg-id="Evento7" tvg-logo="https://raw.githubusercontent.com/ProNeet-27/tv-logo/main/Brasileirao.png" group-title="Eventos",Remo vs Corinthians | Brasileirão
+http://74.208.164.185:8081/evento/7.m3u8
+#EXTINF:-1 tvg-id="Evento8" tvg-logo="https://raw.githubusercontent.com/ProNeet-27/tv-logo/main/Brasileirao.png" group-title="Eventos",Santos vs Botafogo | Brasileirão
+http://74.208.164.185:8081/evento/8.m3u8
+#EXTINF:-1 tvg-id="Evento9" tvg-logo="https://raw.githubusercontent.com/ProNeet-27/tv-logo/main/Brasileirao.png" group-title="Eventos",Palmeiras vs Coritiba | Brasileirão
+http://74.208.164.185:8081/evento/9.m3u8
+#EXTINF:-1 tvg-id="Evento10" tvg-logo="https://raw.githubusercontent.com/ProNeet-27/tv-logo/main/Brasileirao.png" group-title="Eventos",Vasco da Gama vs Vitória | Brasileirão
+http://74.208.164.185:8081/evento/10.m3u8
+#EXTINF:-1 tvg-id="Evento11" tvg-logo="https://raw.githubusercontent.com/ProNeet-27/tv-logo/main/Brasileirao.png" group-title="Eventos",Cruzeiro vs Internacional | Brasileirão
+http://74.208.164.185:8081/evento/11.m3u8
+#EXTINF:-1 tvg-id="Evento12" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/Campeonato_primera_B.png" group-title="Eventos",San Marcos de Arica vs Antofagasta | Primera B Chile
+http://74.208.164.185:8081/evento/12.m3u8
+#EXTINF:-1 tvg-id="Evento13" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/National_Basketball_Association_logo_2017-present.svg" group-title="Eventos",Boston Celtics vs Charlotte Hornets | NBA
+http://74.208.164.185:8081/evento/13.m3u8
+#EXTINF:-1 tvg-id="Evento14" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/NHL_on_ESPN_Logo_2021.png" group-title="Eventos",Montreal Canadiens vs Tampa Bay Lightning | NHL
+http://74.208.164.185:8081/evento/14.m3u8
+#EXTINF:-1 tvg-id="Evento15" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/National_Basketball_Association_logo_2017-present.svg" group-title="Eventos",Detroit Pistons vs Memphis Grizzlies | NBA
+http://74.208.164.185:8081/evento/15.m3u8
+#EXTINF:-1 tvg-id="Evento16" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/National_Basketball_Association_logo_2017-present.svg" group-title="Eventos",Philadelphia 76ers vs Denver Nuggets | NBA
+http://74.208.164.185:8081/evento/16.m3u8
+
+
+#EXTINF:-1 tvg-id="Canal1" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/DSports.svg" group-title="Canales",DirecTV Sports
+http://74.208.164.185:8081/canal/1.m3u8
+#EXTINF:-1 tvg-id="Canal2" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/DIRECTV_Sports_2_Latin_America_(2018).svg" group-title="Canales",DirecTV Sports 2
+http://74.208.164.185:8081/canal/2.m3u8
+#EXTINF:-1 tvg-id="Canal3" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/DSportsM%C3%A1s.png" group-title="Canales",DirecTV Sports Plus
+http://74.208.164.185:8081/canal/3.m3u8
+#EXTINF:-1 tvg-id="Canal4" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/ESPN_wordmark.svg" group-title="Canales",ESPN
+http://74.208.164.185:8081/canal/4.m3u8
+#EXTINF:-1 tvg-id="Canal5" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/ESPN2_logo.svg" group-title="Canales",ESPN 2
+http://74.208.164.185:8081/canal/5.m3u8
+#EXTINF:-1 tvg-id="Canal6" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/ESPN3_logo.svg" group-title="Canales",ESPN 3
+http://74.208.164.185:8081/canal/6.m3u8
+#EXTINF:-1 tvg-id="Canal7" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/ESPN_5_logo.svg" group-title="Canales",ESPN 5
+http://74.208.164.185:8081/canal/7.m3u8
+#EXTINF:-1 tvg-id="Canal8" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/ESPN_6_logo.svg" group-title="Canales",ESPN 6
+http://74.208.164.185:8081/canal/8.m3u8
+#EXTINF:-1 tvg-id="Canal9" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/ESPN_7_logo.svg" group-title="Canales",ESPN 7
+http://74.208.164.185:8081/canal/9.m3u8
+#EXTINF:-1 tvg-id="Canal10" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/ESPN_Premium_logo.svg" group-title="Canales",ESPN Premium
+http://74.208.164.185:8081/canal/10.m3u8
+#EXTINF:-1 tvg-id="Canal11" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/ESPN_wordmark.svg" group-title="Canales",ESPN México
+http://74.208.164.185:8081/canal/11.m3u8
+#EXTINF:-1 tvg-id="Canal12" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/ESPN2_logo.svg" group-title="Canales",ESPN 2 México
+http://74.208.164.185:8081/canal/12.m3u8
+#EXTINF:-1 tvg-id="Canal13" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/ESPN3_logo.svg" group-title="Canales",ESPN 3 México
+http://74.208.164.185:8081/canal/13.m3u8
+#EXTINF:-1 tvg-id="Canal14" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/ESPN_4_logo.svg" group-title="Canales",ESPN 4 México
+http://74.208.164.185:8081/canal/14.m3u8
+#EXTINF:-1 tvg-id="Canal15" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/Fox_Sports_Argentina_2023.svg" group-title="Canales",FOX Sports
+http://74.208.164.185:8081/canal/15.m3u8
+#EXTINF:-1 tvg-id="Canal16" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/Fox_Sports_2_Argentina_2023.svg" group-title="Canales",FOX Sports 2
+http://74.208.164.185:8081/canal/16.m3u8
+#EXTINF:-1 tvg-id="Canal17" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/Fox_Sports_3_Argentina_2023.svg" group-title="Canales",FOX Sports 3
+http://74.208.164.185:8081/canal/17.m3u8
+#EXTINF:-1 tvg-id="Canal18" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/Fox_sports_mx.png" group-title="Canales",FOX Sports México
+http://74.208.164.185:8081/canal/18.m3u8
+#EXTINF:-1 tvg-id="Canal19" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/Fox_sports_2_mx.png" group-title="Canales",FOX Sports 2 México
+http://74.208.164.185:8081/canal/19.m3u8
+#EXTINF:-1 tvg-id="Canal20" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/Fox_sports_premium_mx.png" group-title="Canales",FOX Sports Premium
+http://74.208.164.185:8081/canal/20.m3u8
+#EXTINF:-1 tvg-id="Canal21" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/L1MAX-LOGO.svg" group-title="Canales",Liga 1 Max
+http://74.208.164.185:8081/canal/21.m3u8
+#EXTINF:-1 tvg-id="Canal22" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/TUDN_Logo.svg" group-title="Canales",TUDN
+http://74.208.164.185:8081/canal/22.m3u8
+#EXTINF:-1 tvg-id="Canal23" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/TyC_Sports_logo.svg" group-title="Canales",TyC Sports
+http://74.208.164.185:8081/canal/23.m3u8
+#EXTINF:-1 tvg-id="Canal24" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/BeIN_Sports_XTRA_1_logo.svg" group-title="Canales",beIN Sports Xtra
+http://74.208.164.185:8081/canal/24.m3u8
+
 #EXTINF:-1 tvg-id="FoxSports1.us@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Fox_Sports_1_logo.svg/1920px-Fox_Sports_1_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" group-title="Deportes",Fox Sports 1 (1080p)
 http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/FOX_Sports_2022.svg/1920px-FOX_Sports_2022.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" group-title="Deportes",FOX Sports (1080p)
