@@ -34,34 +34,8 @@ https://avm.ecuamedia.net/educatv/live/playlist.m3u8
 
 
 #PRONEET_INICIO_EVENTO
-#EXTINF:-1 tvg-id="Evento1" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" group-title="Eventos",New Orleans Pelicans vs Los Angeles Lakers | NBA
-http://74.208.164.185:8081/evento/1.m3u8
 #EXTINF:-1 tvg-id="Evento2" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" group-title="Eventos",Utah Mammoth vs Winnipeg Jets | NHL
 http://74.208.164.185:8081/evento/2.m3u8
-#EXTINF:-1 tvg-id="Evento3" tvg-logo="https://raw.githubusercontent.com/ProNeet-27/tv-logo/main/Ligamx.png" group-title="Eventos",Toluca vs Cruz Azul | Liga MX
-http://74.208.164.185:8081/evento/3.m3u8
-#EXTINF:-1 tvg-id="Evento4" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" group-title="Eventos",Phoenix Suns vs Sacramento Kings | NBA
-http://74.208.164.185:8081/evento/4.m3u8
-#EXTINF:-1 tvg-id="Evento5" tvg-logo="https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3c6.png" group-title="Eventos",CC LA CS Cartagines vs LD Alajuelense CONCACAF Central American Cup
-http://74.208.164.185:8081/evento/5.m3u8
-#EXTINF:-1 tvg-id="Evento6" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" group-title="Eventos",St. Louis Blues vs Pittsburgh Penguins | NHL
-http://74.208.164.185:8081/evento/6.m3u8
-#EXTINF:-1 tvg-id="Evento7" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" group-title="Eventos",Atlanta Hawks vs Indiana Pacers | NBA
-http://74.208.164.185:8081/evento/7.m3u8
-#EXTINF:-1 tvg-id="Evento13" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" group-title="Eventos",Boston Celtics vs Charlotte Hornets | NBA
-http://74.208.164.185:8081/evento/13.m3u8
-#EXTINF:-1 tvg-id="Evento14" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" group-title="Eventos",Montreal Canadiens vs Tampa Bay Lightning | NHL
-http://74.208.164.185:8081/evento/14.m3u8
-#EXTINF:-1 tvg-id="Evento17" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" group-title="Eventos",San Antonio Spurs vs Toronto Raptors | NBA
-http://74.208.164.185:8081/evento/17.m3u8
-#EXTINF:-1 tvg-id="Evento18" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" group-title="Eventos",Oklahoma City Thunder vs Brooklyn Nets | NBA
-http://74.208.164.185:8081/evento/18.m3u8
-#EXTINF:-1 tvg-id="Evento19" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" group-title="Eventos",Dallas Mavericks vs Orlando Magic | NBA
-http://74.208.164.185:8081/evento/19.m3u8
-#EXTINF:-1 tvg-id="Evento20" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" group-title="Eventos",Milwaukee Bucks vs New York Knicks | NBA
-http://74.208.164.185:8081/evento/20.m3u8
-#EXTINF:-1 tvg-id="Evento24" tvg-logo="https://raw.githubusercontent.com/ProNeet-27/tv-logo/main/Ligacokombiabetplay.png" group-title="Eventos",Atlético Nacional vs Independiente Santa Fe | Liga BetPlay
-http://74.208.164.185:8081/evento/24.m3u8
 #PRONEET_FIN_EVENTO
 
 
