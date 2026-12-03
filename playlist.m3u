@@ -3,13 +3,13 @@
 https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa.smil/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="Ecuavisa.ec@Guayaquil" tvg-logo="https://i.imgur.com/Hl5wowk.png" group-title="Ecuador",Ecuavisa Play
 https://dai.google.com/linear/hls/event/GyPkTVDZSXGhpOvxPK7m2g/master.m3u8
-#DESACTIVADO:#EXTINF:-1 tvg-id="Teleamazonas.ec@Quito" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/Logoteleamazonas.png" group-title="Ecuador",Teleamazonas
+#DESACTIVADO:#EXTINF:-1 tvg-id="Teleamazonas.ec@Quito" tvg-logo="https://www.lyngsat.com/logo/tv/tt/teleamazonas-ec.png" group-title="Ecuador",Teleamazonas
 #DESACTIVADO:https://teleamazonas-live.cdn.vustreams.com/live/fd4ab346-b4e3-4628-abf0-b5a1bc192428/live.isml/playlist.m3u8
 #DESACTIVADO:#EXTINF:-1 tvg-id="TCTelevision.ec@SD" tvg-logo="https://i.imgur.com/okK02EN.png" group-title="Ecuador",TC Television
 #DESACTIVADO:http://45.224.97.181:9999/TC/index.m3u8
 #DESACTIVADO:#EXTINF:-1 tvg-id="RTS.ec@SD" tvg-logo="https://i.imgur.com/PML8cJA.png" group-title="Ecuador",RTS
 #DESACTIVADO:http://45.224.97.181:9999/RTS/index.m3u8
-#DESACTIVADO:#EXTINF:-1 tvg-id="Gamavision.ec@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/94/Gamavisi%C3%B3n2018new.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="Ecuador",Gamavision
+#DESACTIVADO:#EXTINF:-1 tvg-id="Gamavision.ec@SD" tvg-logo="https://www.lyngsat.com/logo/tv/gg/gamavision-ec.png" group-title="Ecuador",Gamavision
 #DESACTIVADO:http://45.224.97.181:9999/Gamavision/index.m3u8
 #DESACTIVADO:#EXTINF:-1 tvg-id="OromarTV.ec@SD" tvg-logo="https://oromartv.com/images/OTV400.png" group-title="Ecuador",Oromar TV
 #DESACTIVADO:http://45.224.97.181:9999/Oromar/index.m3u8
@@ -34,7 +34,7 @@ https://avm.ecuamedia.net/educatv/live/playlist.m3u8
 
 
 #PRONEET_INICIO_EVENTO
-#EXTINF:-1 tvg-id="Evento1" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/National_Basketball_Association_logo_2017-present.svg" group-title="Eventos",New Orleans Pelicans vs Los Angeles Lakers | NBA
+#EXTINF:-1 tvg-id="Evento1" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" group-title="Eventos",New Orleans Pelicans vs Los Angeles Lakers | NBA
 http://74.208.164.185:8081/evento/1.m3u8
 #EXTINF:-1 tvg-id="Evento2" tvg-logo="https://raw.githubusercontent.com/ProNeet-27/tv-logo/main/Copa%20argentina.png" group-title="Eventos",Boca Juniors vs Platense | Copa Argentina
 http://74.208.164.185:8081/evento/2.m3u8
@@ -46,7 +46,7 @@ http://74.208.164.185:8081/evento/4.m3u8
 http://74.208.164.185:8081/evento/5.m3u8
 #EXTINF:-1 tvg-id="Evento6" tvg-logo="https://raw.githubusercontent.com/ProNeet-27/tv-logo/main/Brasileirao.png" group-title="Eventos",Grêmio vs Mirassol | Brasileirão
 http://74.208.164.185:8081/evento/6.m3u8
-#EXTINF:-1 tvg-id="Evento7" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/National_Basketball_Association_logo_2017-present.svg" group-title="Eventos",Atlanta Hawks vs Indiana Pacers | NBA
+#EXTINF:-1 tvg-id="Evento7" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" group-title="Eventos",Atlanta Hawks vs Indiana Pacers | NBA
 http://74.208.164.185:8081/evento/7.m3u8
 #EXTINF:-1 tvg-id="Evento8" tvg-logo="https://raw.githubusercontent.com/ProNeet-27/tv-logo/main/Brasileirao.png" group-title="Eventos",Santos vs Botafogo | Brasileirão
 http://74.208.164.185:8081/evento/8.m3u8
@@ -56,23 +56,23 @@ http://74.208.164.185:8081/evento/9.m3u8
 http://74.208.164.185:8081/evento/10.m3u8
 #EXTINF:-1 tvg-id="Evento11" tvg-logo="https://raw.githubusercontent.com/ProNeet-27/tv-logo/main/Brasileirao.png" group-title="Eventos",Cruzeiro vs Internacional | Brasileirão
 http://74.208.164.185:8081/evento/11.m3u8
-#EXTINF:-1 tvg-id="Evento12" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/Campeonato_primera_B.png" group-title="Eventos",San Marcos de Arica vs Antofagasta | Primera B
+#EXTINF:-1 tvg-id="Evento12" tvg-logo="https://www.campeonatochileno.cl/wp-content/uploads/2025/02/logo-liga-ascenso-caixun-04%402x.png" group-title="Eventos",San Marcos de Arica vs Antofagasta | Primera B
 http://74.208.164.185:8081/evento/12.m3u8
-#EXTINF:-1 tvg-id="Evento13" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/National_Basketball_Association_logo_2017-present.svg" group-title="Eventos",Boston Celtics vs Charlotte Hornets | NBA
+#EXTINF:-1 tvg-id="Evento13" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" group-title="Eventos",Boston Celtics vs Charlotte Hornets | NBA
 http://74.208.164.185:8081/evento/13.m3u8
-#EXTINF:-1 tvg-id="Evento14" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/NHL_on_ESPN_Logo_2021.png" group-title="Eventos",Montreal Canadiens vs Tampa Bay Lightning | NHL
+#EXTINF:-1 tvg-id="Evento14" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" group-title="Eventos",Montreal Canadiens vs Tampa Bay Lightning | NHL
 http://74.208.164.185:8081/evento/14.m3u8
-#EXTINF:-1 tvg-id="Evento15" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/National_Basketball_Association_logo_2017-present.svg" group-title="Eventos",Detroit Pistons vs Memphis Grizzlies | NBA
+#EXTINF:-1 tvg-id="Evento15" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" group-title="Eventos",Detroit Pistons vs Memphis Grizzlies | NBA
 http://74.208.164.185:8081/evento/15.m3u8
-#EXTINF:-1 tvg-id="Evento16" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/National_Basketball_Association_logo_2017-present.svg" group-title="Eventos",Philadelphia 76ers vs Denver Nuggets | NBA
+#EXTINF:-1 tvg-id="Evento16" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" group-title="Eventos",Philadelphia 76ers vs Denver Nuggets | NBA
 http://74.208.164.185:8081/evento/16.m3u8
-#EXTINF:-1 tvg-id="Evento17" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/National_Basketball_Association_logo_2017-present.svg" group-title="Eventos",San Antonio Spurs vs Toronto Raptors | NBA
+#EXTINF:-1 tvg-id="Evento17" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" group-title="Eventos",San Antonio Spurs vs Toronto Raptors | NBA
 http://74.208.164.185:8081/evento/17.m3u8
-#EXTINF:-1 tvg-id="Evento18" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/National_Basketball_Association_logo_2017-present.svg" group-title="Eventos",Oklahoma City Thunder vs Brooklyn Nets | NBA
+#EXTINF:-1 tvg-id="Evento18" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" group-title="Eventos",Oklahoma City Thunder vs Brooklyn Nets | NBA
 http://74.208.164.185:8081/evento/18.m3u8
-#EXTINF:-1 tvg-id="Evento19" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/National_Basketball_Association_logo_2017-present.svg" group-title="Eventos",Dallas Mavericks vs Orlando Magic | NBA
+#EXTINF:-1 tvg-id="Evento19" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" group-title="Eventos",Dallas Mavericks vs Orlando Magic | NBA
 http://74.208.164.185:8081/evento/19.m3u8
-#EXTINF:-1 tvg-id="Evento20" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/National_Basketball_Association_logo_2017-present.svg" group-title="Eventos",Milwaukee Bucks vs New York Knicks | NBA
+#EXTINF:-1 tvg-id="Evento20" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" group-title="Eventos",Milwaukee Bucks vs New York Knicks | NBA
 http://74.208.164.185:8081/evento/20.m3u8
 #EXTINF:-1 tvg-id="Evento21" tvg-logo="https://raw.githubusercontent.com/ProNeet-27/tv-logo/main/Brasileirao.png" group-title="Eventos",Athletico Paranaense vs São Paulo | Brasileirão
 http://74.208.164.185:8081/evento/21.m3u8
@@ -84,61 +84,61 @@ http://74.208.164.185:8081/evento/23.m3u8
 
 
 #PRONEET_INICIO_CANAL
-#EXTINF:-1 tvg-id="Canal1" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/DSports.svg" group-title="Canales",DirecTV Sports
+#EXTINF:-1 tvg-id="Canal1" tvg-logo="https://www.tvlogo.org/world-latin-america/dsports-lam.png" group-title="Canales",DirecTV Sports
 http://74.208.164.185:8081/canal/1.m3u8
-#EXTINF:-1 tvg-id="Canal2" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/DIRECTV_Sports_2_Latin_America_(2018).svg" group-title="Canales",DirecTV Sports 2
+#EXTINF:-1 tvg-id="Canal2" tvg-logo="https://www.tvlogo.org/world-latin-america/dsports2-lam.png" group-title="Canales",DirecTV Sports 2
 http://74.208.164.185:8081/canal/2.m3u8
-#EXTINF:-1 tvg-id="Canal3" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/DSportsM%C3%A1s.png" group-title="Canales",DirecTV Sports Plus
+#EXTINF:-1 tvg-id="Canal3" tvg-logo="https://www.tvlogo.org/world-latin-america/dsports-plus-lam.png" group-title="Canales",DirecTV Sports Plus
 http://74.208.164.185:8081/canal/3.m3u8
-#EXTINF:-1 tvg-id="Canal4" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/ESPN_wordmark.svg" group-title="Canales",ESPN
+#EXTINF:-1 tvg-id="Canal4" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-lam.png" group-title="Canales",ESPN
 http://74.208.164.185:8081/canal/4.m3u8
-#EXTINF:-1 tvg-id="Canal5" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/ESPN2_logo.svg" group-title="Canales",ESPN 2
+#EXTINF:-1 tvg-id="Canal5" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-2-lam.png" group-title="Canales",ESPN 2
 http://74.208.164.185:8081/canal/5.m3u8
-#EXTINF:-1 tvg-id="Canal6" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/ESPN3_logo.svg" group-title="Canales",ESPN 3
+#EXTINF:-1 tvg-id="Canal6" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-3-lam.png" group-title="Canales",ESPN 3
 http://74.208.164.185:8081/canal/6.m3u8
-#EXTINF:-1 tvg-id="Canal7" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/ESPN_5_logo.svg" group-title="Canales",ESPN 5
+#EXTINF:-1 tvg-id="Canal7" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-5-lam.png" group-title="Canales",ESPN 5
 http://74.208.164.185:8081/canal/7.m3u8
-#EXTINF:-1 tvg-id="Canal8" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/ESPN_6_logo.svg" group-title="Canales",ESPN 6
+#EXTINF:-1 tvg-id="Canal8" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-6-lam.png" group-title="Canales",ESPN 6
 http://74.208.164.185:8081/canal/8.m3u8
-#EXTINF:-1 tvg-id="Canal9" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/ESPN_7_logo.svg" group-title="Canales",ESPN 7
+#EXTINF:-1 tvg-id="Canal9" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-7-lam.png" group-title="Canales",ESPN 7
 http://74.208.164.185:8081/canal/9.m3u8
-#EXTINF:-1 tvg-id="Canal11" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/ESPN_wordmark.svg" group-title="Canales",ESPN México
+#EXTINF:-1 tvg-id="Canal11" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-lam.png" group-title="Canales",ESPN México
 http://74.208.164.185:8081/canal/11.m3u8
-#EXTINF:-1 tvg-id="Canal12" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/ESPN2_logo.svg" group-title="Canales",ESPN 2 México
+#EXTINF:-1 tvg-id="Canal12" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-2-lam.png" group-title="Canales",ESPN 2 México
 http://74.208.164.185:8081/canal/12.m3u8
-#EXTINF:-1 tvg-id="Canal13" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/ESPN3_logo.svg" group-title="Canales",ESPN 3 México
+#EXTINF:-1 tvg-id="Canal13" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-3-lam.png" group-title="Canales",ESPN 3 México
 http://74.208.164.185:8081/canal/13.m3u8
-#EXTINF:-1 tvg-id="Canal14" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/ESPN_4_logo.svg" group-title="Canales",ESPN 4 México
+#EXTINF:-1 tvg-id="Canal14" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-4-lam.png" group-title="Canales",ESPN 4 México
 http://74.208.164.185:8081/canal/14.m3u8
-#EXTINF:-1 tvg-id="Canal15" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/Fox_Sports_Argentina_2023.svg" group-title="Canales",FOX Sports
+#EXTINF:-1 tvg-id="Canal15" tvg-logo="https://www.tvlogo.org/world-latin-america/fox-sports-lam.png" group-title="Canales",FOX Sports
 http://74.208.164.185:8081/canal/15.m3u8
-#EXTINF:-1 tvg-id="Canal16" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/Fox_Sports_2_Argentina_2023.svg" group-title="Canales",FOX Sports 2
+#EXTINF:-1 tvg-id="Canal16" tvg-logo="https://www.tvlogo.org/world-latin-america/fox-sports-2-lam.png" group-title="Canales",FOX Sports 2
 http://74.208.164.185:8081/canal/16.m3u8
-#EXTINF:-1 tvg-id="Canal17" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/Fox_Sports_3_Argentina_2023.svg" group-title="Canales",FOX Sports 3
+#EXTINF:-1 tvg-id="Canal17" tvg-logo="https://www.tvlogo.org/world-latin-america/fox-sports-3-lam.png" group-title="Canales",FOX Sports 3
 http://74.208.164.185:8081/canal/17.m3u8
-#EXTINF:-1 tvg-id="Canal18" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/Fox_sports_mx.png" group-title="Canales",FOX Sports México
+#EXTINF:-1 tvg-id="Canal18" tvg-logo="https://www.tvlogo.org/world-latin-america/fox-sports-lam.png" group-title="Canales",FOX Sports México
 http://74.208.164.185:8081/canal/18.m3u8
-#EXTINF:-1 tvg-id="Canal19" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/Fox_sports_2_mx.png" group-title="Canales",FOX Sports 2 México
+#EXTINF:-1 tvg-id="Canal19" tvg-logo="https://www.tvlogo.org/world-latin-america/fox-sports-2-lam.png" group-title="Canales",FOX Sports 2 México
 http://74.208.164.185:8081/canal/19.m3u8
-#EXTINF:-1 tvg-id="Canal21" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/L1MAX-LOGO.svg" group-title="Canales",Liga 1 Max
+#EXTINF:-1 tvg-id="Canal21" tvg-logo="https://www.lyngsat.com/logo/tv/ll/liga-1-max-pe.png" group-title="Canales",Liga 1 Max
 http://74.208.164.185:8081/canal/21.m3u8
-#EXTINF:-1 tvg-id="Canal22" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/TUDN_Logo.svg" group-title="Canales",TUDN
+#EXTINF:-1 tvg-id="Canal22" tvg-logo="https://www.tvlogo.org/mexico/tudn-mx.png" group-title="Canales",TUDN
 http://74.208.164.185:8081/canal/22.m3u8
-#EXTINF:-1 tvg-id="Canal23" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/TyC_Sports_logo.svg" group-title="Canales",TyC Sports
+#EXTINF:-1 tvg-id="Canal23" tvg-logo="https://www.tvlogo.org/argentina/tyc-sports-ar.png" group-title="Canales",TyC Sports
 http://74.208.164.185:8081/canal/23.m3u8
 #PRONEET_FIN_CANAL
 
-#EXTINF:-1 tvg-id="FoxSports1.us@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Fox_Sports_1_logo.svg/1920px-Fox_Sports_1_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" group-title="Deportes",Fox Sports 1 (1080p)
+#EXTINF:-1 tvg-id="FoxSports1.us@HD" tvg-logo="https://i.imgur.com/O9BapV9.png" group-title="Deportes",Fox Sports 1 (1080p)
 http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/FOX_Sports_2022.svg/1920px-FOX_Sports_2022.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" group-title="Deportes",FOX Sports (1080p)
+#EXTINF:-1 tvg-id="" tvg-logo="https://www.tvlogo.org/world-latin-america/fox-sports-lam.png" group-title="Deportes",FOX Sports (1080p)
 https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8
 #EXTINF:-1 tvg-id="ESPN.br@SD" tvg-logo="https://1000marcas.net/wp-content/uploads/2020/02/logo-ESPN-1280x768.png" group-title="Deportes",ESPN (1080p)
 http://181.78.197.59:8000/play/a07z/index.m3u8
 #EXTINF:-1 tvg-id="ESPN3.br@SD" tvg-logo="https://e7.pngegg.com/pngimages/20/364/png-clipart-espn3-watchespn-espn-com-streaming-media-espn-3-television-text.png" group-title="Deportes",ESPN 3 (720p)
 http://181.78.197.59:8000/play/a081/index.m3u8
-#EXTINF:-1 tvg-id="ESPN4.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/1920px-ESPN_4_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" group-title="Deportes",ESPN 4 (1080p)
+#EXTINF:-1 tvg-id="ESPN4.br@SD" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-4-lam.png" group-title="Deportes",ESPN 4 (1080p)
 http://181.78.197.59:8000/play/a07n/index.m3u8
-#DESACTIVADO:#EXTINF:-1 tvg-id="ESPNDeportes.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/ESPN_Deportes.svg/1920px-ESPN_Deportes.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" group-title="Deportes",ESPN Deportes (720p)
+#DESACTIVADO:#EXTINF:-1 tvg-id="ESPNDeportes.us@SD" tvg-logo="https://www.tvlogo.org/united-states/espn-deportes-us.png" group-title="Deportes",ESPN Deportes (720p)
 #DESACTIVADO:http://40.160.24.58/ESPN_DEPORTES/index.m3u8
 #DESACTIVADO:#EXTINF:-1 tvg-id="ESPNU.us@SD" tvg-logo="https://i.imgur.com/HiBrysh.png" group-title="Deportes",ESPNU (720p)
 #DESACTIVADO:http://23.237.104.106:8080/USA_ESPNU/index.m3u8
@@ -152,11 +152,11 @@ http://138.121.15.230:9002/WIN-SPORT/index.m3u8
 https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
 #DESACTIVADO:#EXTINF:-1 tvg-id="NFLNetwork.us@SD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/nfl-network-us.png" group-title="Deportes",NFL Network (720p)
 #DESACTIVADO:http://23.237.104.106:8080/USA_NFL_NETWORK/index.m3u8
-#EXTINF:-1 tvg-id="FIFAPlus.uk@HispanicAmerica" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Deportes",FIFA+ Hispanic America (720p)
+#EXTINF:-1 tvg-id="FIFAPlus.uk@HispanicAmerica" tvg-logo="https://images.pluto.tv/channels/63d91d2560bc8f0008a225e4/colorLogoPNG_1750064962067.png" group-title="Deportes",FIFA+ Hispanic America (720p)
 https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbXhfRklGQVBsdXNTcGFuaXNoLTFfSExT/playlist.m3u8
-#EXTINF:-1 tvg-id="FIFAPlus.uk@Spain" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Deportes",FIFA+ Spain (720p)
+#EXTINF:-1 tvg-id="FIFAPlus.uk@Spain" tvg-logo="https://images.pluto.tv/channels/63d91d2560bc8f0008a225e4/colorLogoPNG_1750064962067.png" group-title="Deportes",FIFA+ Spain (720p)
 https://d63fabad.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX0ZJRkFQbHVzU3BhbmlzaF9ITFM/playlist.m3u8
-#DESACTIVADO:#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/960px-UFC_Logo.svg.png" group-title="Deportes",UFC (1080p)
+#DESACTIVADO:#EXTINF:-1 tvg-id="" tvg-logo="https://logodownload.org/wp-content/uploads/2014/10/ufc-logo-4-1.png" group-title="Deportes",UFC (1080p)
 #DESACTIVADO:https://aegis-cloudfront-1.tubi.video/a78ea283-8666-44a1-a0f6-fde5d229ac21/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/5pMo7dL.png" group-title="Deportes",Realmadrid TV (720p)
 https://jmp2.uk/plu-660d714719ca71000849cc1f.m3u8
@@ -164,9 +164,9 @@ https://jmp2.uk/plu-660d714719ca71000849cc1f.m3u8
 #DESACTIVADO:https://live20.bozztv.com/dvrfl06/astv/astv-barca/index.m3u8
 #EXTINF:-1 tvg-id="TOPBarca.pl@SD" tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/7c59e962-086b-4d64-afb3-7f83ca8c3377-width200-quality90.jpeg" group-title="Deportes",TOP Barca (1080p)
 https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8
-#DESACTIVADO:#EXTINF:-1 tvg-id="CazeTV.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/6/64/Caz%C3%A9TV_logo.svg/1280px-Caz%C3%A9TV_logo.svg.png" group-title="Deportes",CazeTV (1080i)
+#DESACTIVADO:#EXTINF:-1 tvg-id="CazeTV.br@SD" tvg-logo="https://logodownload.org/wp-content/uploads/2024/03/cazetv-logo-2.png" group-title="Deportes",CazeTV (1080i)
 #DESACTIVADO:https://dfr80qz435crc.cloudfront.net/MNOP/Amagi/Caze/Caze_TV_BR/Caze_TV.m3u8
-#DESACTIVADO:#EXTINF:-1 tvg-id="GolfChannelLatinAmerica.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Golf_Channel_Logo_2018.png/960px-Golf_Channel_Logo_2018.png" group-title="Deportes",Golf Channel Latin America (1080p)
+#DESACTIVADO:#EXTINF:-1 tvg-id="GolfChannelLatinAmerica.us@SD" tvg-logo="https://www.tvlogo.org/world-latin-america/golf-channel-on-nbc-lam.png" group-title="Deportes",Golf Channel Latin America (1080p)
 #DESACTIVADO:http://72.1.184.5:8089/play/a0cw/index.m3u8
 #DESACTIVADO:#EXTINF:-1 tvg-id="DisneyJunior.us@LatinAmerica" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/disney-jr-ar.png" group-title="Infantiles",Disney Jr. Latin America (1080p)
 #DESACTIVADO:http://177.234.249.178:8888/DISNEY-JR/index.m3u8
@@ -180,11 +180,11 @@ https://jmp2.uk/plu-5d8d08395f39465da6fb3ec4.m3u8
 https://jmp2.uk/plu-6824cda00101510f9eeaa011.m3u8
 #EXTINF:-1 tvg-id="NickJrPlutoTV.us@CA" tvg-logo="https://images.pluto.tv/channels/62bdb75c3afd1200079146a6/colorLogoPNG.png" group-title="Infantiles",Nick Jr. Pluto TV
 https://jmp2.uk/plu-62bdb75c3afd1200079146a6.m3u8
-#EXTINF:-1 tvg-id="DreamWorksChannelLatinAmerica.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/5/55/960px-DreamWorks_Animation_SKG_logo_with_fishing_boy.png/330px-1024px-DreamWorks_Animation_SKG_logo_with_fishing_boy.png" group-title="Infantiles",DreamWorks Channel Latin America (1080p)
+#EXTINF:-1 tvg-id="DreamWorksChannelLatinAmerica.us@SD" tvg-logo="https://i.imgur.com/mZnH8ep.png" group-title="Infantiles",DreamWorks Channel Latin America (1080p)
 http://138.121.15.230:9002/DREAMWORKS/index.m3u8
-#DESACTIVADO:#EXTINF:-1 tvg-id="AdultSwimLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/960px-Adult_Swim_2003_logo.svg.png" group-title="Infantiles",Adult Swim Latin America (1080p)
+#DESACTIVADO:#EXTINF:-1 tvg-id="AdultSwimLatinAmerica.us@Panregional" tvg-logo="https://www.tvlogo.org/united-states/adult-swim-us.png" group-title="Infantiles",Adult Swim Latin America (1080p)
 #DESACTIVADO:https://cablered.iptvperu.tv:1936/cablered/adultswing_new/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Infantiles",Cartoon Classics (1080p)
+#EXTINF:-1 tvg-id="" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/6740dbc2d007413d5db358bf/images/logo_20241119_223053_61.png" group-title="Infantiles",Cartoon Classics (1080p)
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d5543c06-5122-49a7-9662-32187f48aa2c/manifest.m3u8
 #EXTINF:-1 tvg-id="Crunchyroll.us@SD" tvg-logo="https://i.imgur.com/2FlIQUO.png" group-title="Infantiles",Crunchyroll (720p)
 https://jmp2.uk/plu-65652f7fc0fc88000883537a.m3u8
@@ -198,7 +198,7 @@ https://dvu7aia8rjlfm.cloudfront.net/master.m3u8
 https://jmp2.uk/plu-629a066860ef810008267b70.m3u8
 #EXTINF:-1 tvg-id="Avatar.de@GB" tvg-logo="https://images.pluto.tv/channels/656df599c0fc8800089c75ab/colorLogoPNG.png" group-title="Infantiles",Avatar
 https://jmp2.uk/plu-656df599c0fc8800089c75ab.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Infantiles",Beyblade en Español (1080p)
+#EXTINF:-1 tvg-id="" tvg-logo="https://images.pluto.tv/channels/664c8ba33d173b00080ef0c8/colorLogoPNG.png" group-title="Infantiles",Beyblade en Español (1080p)
 https://amg01796-amg01796c8-rakuten-es-5333.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-beybladees-rakutenes/playlist.m3u8
 #EXTINF:-1 tvg-id="InazumaEleven.us@France" tvg-logo="https://i.imgur.com/pLv0T3D.png" group-title="Infantiles",Inazuma Eleven
 https://jmp2.uk/plu-632c6df43d2bc5000751f621.m3u8
@@ -208,25 +208,25 @@ https://jmp2.uk/plu-6683b680efa2a10008e8a393.m3u8
 http://138.121.15.230:9002/BABY-TV/index.m3u8
 #DESACTIVADO:#EXTINF:-1 tvg-id="CineSony.us@SD" tvg-logo="https://i.imgur.com/bZWoDTg.png" group-title="Películas",Cine Sony (1080p)
 #DESACTIVADO:http://177.234.249.178:8888/SONY-MOVIES/index.m3u8
-#DESACTIVADO:#EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png" group-title="Películas",Sony Movies Latin America (720p)
+#DESACTIVADO:#EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us@SD" tvg-logo="https://www.lyngsat.com/logo/tv/ss/sony-movies-us-uk.png" group-title="Películas",Sony Movies Latin America (720p)
 #DESACTIVADO:http://40.160.24.55/SONY_MOVIES/index.m3u8
 #EXTINF:-1 tvg-id="ParamountMovieChannel.us@SD" tvg-logo="https://i.imgur.com/sj5h9bl.png" group-title="Películas",Paramount Movie Channel
 https://jmp2.uk/plu-5cb0cae7a461406ffe3f5213.m3u8
 #EXTINF:-1 tvg-id="ParamountNetworkdePlutoTV.de@ES" tvg-logo="https://images.pluto.tv/channels/68d566603d3a9580eb461251/colorLogoPNG_1762199133146.png" group-title="Películas",Paramount Network de Pluto TV
 https://jmp2.uk/plu-68d566603d3a9580eb461251.m3u8
-#DESACTIVADO:#EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png" group-title="Películas",Studio Universal Latin America (1080p)
+#DESACTIVADO:#EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us@Panregional" tvg-logo="https://www.tvlogo.org/world-latin-america/studio-universal-lam.png" group-title="Películas",Studio Universal Latin America (1080p)
 #DESACTIVADO:http://45.162.193.35/STUDIO-UNIVERSAL/index.m3u8
 #DESACTIVADO:#EXTINF:-1 tvg-id="AMCLatinAmerica.us@Panregional" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/amc-ar.png" group-title="Películas",AMC Latin America (1080p)
 #DESACTIVADO:http://45.162.193.35/AMC/index.m3u8
 #EXTINF:-1 tvg-id="AXNLatinAmerica.us@CentralAmerica" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/axn-ar.png" group-title="Películas",AXN Latin America (1080p)
 http://138.121.15.230:9002/AXN/index.m3u8
-#DESACTIVADO:#EXTINF:-1 tvg-id="StarChannelLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="Películas",Star Channel Latin America (1080p)
+#DESACTIVADO:#EXTINF:-1 tvg-id="StarChannelLatinAmerica.us@Panregional" tvg-logo="https://www.tvlogo.org/world-latin-america/star-channel-lam.png" group-title="Películas",Star Channel Latin America (1080p)
 #DESACTIVADO:http://45.162.193.35/STAR_CHANNEL/index.m3u8
 #DESACTIVADO:#EXTINF:-1 tvg-id="FXLatinAmerica.us@Panregional" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/fx-ar.png" group-title="Películas",FX Latin America (1080p)
 #DESACTIVADO:http://45.162.193.35/FX/index.m3u8
-#EXTINF:-1 tvg-id="Cinecanal.us@Pacific" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png" group-title="Películas",Cinecanal Pacific (1080p)
+#EXTINF:-1 tvg-id="Cinecanal.us@Pacific" tvg-logo="https://www.tvlogo.org/world-latin-america/cine-canal-lam.png" group-title="Películas",Cinecanal Pacific (1080p)
 http://138.121.15.230:9002/CINECANAL/index.m3u8
-#DESACTIVADO:#EXTINF:-1 tvg-id="Cinecanal.us@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png" group-title="Películas",Cinecanal South (1080p)
+#DESACTIVADO:#EXTINF:-1 tvg-id="Cinecanal.us@South" tvg-logo="https://www.tvlogo.org/world-latin-america/cine-canal-lam.png" group-title="Películas",Cinecanal South (1080p)
 #DESACTIVADO:http://45.162.193.35/CINECANAL/index.m3u8
 #DESACTIVADO:#EXTINF:-1 tvg-id="CineMexicano.us@SD" tvg-logo="https://i.imgur.com/BhHKphL.png" group-title="Películas",Cine Mexicano (1080p)
 #DESACTIVADO:http://177.234.249.178:8888/AMERICA/index.m3u8
@@ -246,7 +246,7 @@ https://jmp2.uk/plu-5f5136317aedfb0007016f93.m3u8
 https://d1si3n1st4nkgb.cloudfront.net/10502/88886011/hls/master.m3u8?ads.xumo_channelId=88886011
 #EXTINF:-1 tvg-id="CinePremiere.us@SD" tvg-logo="https://i.imgur.com/PdhWTO6.png" group-title="Películas",Cine Premiere
 https://jmp2.uk/plu-5cf968040ab7d8f181e6a68b.m3u8
-#DESACTIVADO:#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Películas",Cine Estrella (1080p)
+#DESACTIVADO:#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/IZxjnyp.png" group-title="Películas",Cine Estrella (1080p)
 #DESACTIVADO:https://aegis-cloudfront-1.tubi.video/e1921b21-6cd6-4b21-bb46-832cbb74485c/playlist.m3u8
 #EXTINF:-1 tvg-id="PlutoTVALaMexicana.us@LatAm" tvg-logo="https://images.pluto.tv/channels/5dfcde52d28b09000a42d7a2/colorLogoPNG.png" group-title="Películas",Pluto TV A La Mexicana
 https://jmp2.uk/plu-5dfcde52d28b09000a42d7a2.m3u8
@@ -272,13 +272,13 @@ https://jmp2.uk/plu-6683cd2fca74680008772545.m3u8
 https://jmp2.uk/plu-5dcde27ffae9520009c0c75a.m3u8
 #EXTINF:-1 tvg-id="Unidaddeinvestigacion.us@Spain" tvg-logo="https://i.imgur.com/tc3zenG.png" group-title="Misterio y Crimen",Unidad de investigacion
 https://jmp2.uk/plu-61bb2814ac085a00074309a6.m3u8
-#DESACTIVADO:#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Misterio y Crimen",Zona Investigacion TV (720p)
+#DESACTIVADO:#EXTINF:-1 tvg-id="" tvg-logo="https://images.pluto.tv/channels/680bdaf54d7cf165c705f91e/colorLogoPNG.png" group-title="Misterio y Crimen",Zona Investigacion TV (720p)
 #DESACTIVADO:https://jmp2.uk/plu-680bdaf54d7cf165c705f91e.m3u8
 #EXTINF:-1 tvg-id="PlutoTVMisterios.us@LatAm" tvg-logo="https://images.pluto.tv/channels/5fac52f142044f00078e2a51/colorLogoPNG.png" group-title="Misterio y Crimen",Pluto TV Misterios
 https://jmp2.uk/plu-5dcde2f53449c50009b2b4dc.m3u8
 #EXTINF:-1 tvg-id="PlutoTVMisteriosMedicos.us@SD" tvg-logo="https://i.imgur.com/1WDFKF0.png" group-title="Misterio y Crimen",Misterios Medicos
 https://jmp2.uk/plu-5f230e416b68ff00075b0139.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Misterio y Crimen",Crimen (720p)
+#EXTINF:-1 tvg-id="" tvg-logo="https://images.pluto.tv/channels/6732499ce40c4a0008bb9894/colorLogoPNG.png" group-title="Misterio y Crimen",Crimen (720p)
 https://jmp2.uk/plu-6732499ce40c4a0008bb9894.m3u8
 #EXTINF:-1 tvg-id="CrimenHistoria.es@SD" tvg-logo="https://images.pluto.tv/channels/64ddcbb14c5ed80008fad416/colorLogoPNG.png" group-title="Misterio y Crimen",Crimen & Historia (720p)
 https://jmp2.uk/plu-64ddcbb14c5ed80008fad416.m3u8
@@ -286,23 +286,23 @@ https://jmp2.uk/plu-64ddcbb14c5ed80008fad416.m3u8
 https://jmp2.uk/plu-624af40c004f8000079b784d.m3u8
 #EXTINF:-1 tvg-id="PlutoTVSeriesdeCrimen.us@LatAm" tvg-logo="https://images.pluto.tv/channels/655f62ff954b020008c91ec6/colorLogoPNG.png" group-title="Misterio y Crimen",Pluto TV Series de Crimen
 https://jmp2.uk/plu-655f62ff954b020008c91ec6.m3u8
-#DESACTIVADO:#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Misterio y Crimen",Cops en Español (720p)
+#DESACTIVADO:#EXTINF:-1 tvg-id="" tvg-logo="https://provider-static.plex.tv/epg/cms/production/59b63843-4b98-42fd-bf78-c269ce56cdb5/COPS_en_espanol_-_channel_logo_colour_-_1500x1000.png_James_Roebuck.png" group-title="Misterio y Crimen",Cops en Español (720p)
 #DESACTIVADO:https://rightsboosterltd-cops-1-es.rakuten.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="PlutoTVDogelcazarrecompensas.us@SD" tvg-logo="https://i.imgur.com/h3kSZLc.png" group-title="Misterio y Crimen",Dog el cazarrecompensas
 https://jmp2.uk/plu-5f9992c685a2a80007fa414a.m3u8
 #EXTINF:-1 tvg-id="PlutoTVHistoriasdeUltratumba.us@LatAm" tvg-logo="https://images.pluto.tv/channels/5f4d3696d938c900072679fd/colorLogoPNG.png" group-title="Misterio y Crimen",Historias de Ultratumba
 https://jmp2.uk/plu-5f4d3696d938c900072679fd.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Misterio y Crimen",Archivos Extraterrestres
+#EXTINF:-1 tvg-id="" tvg-logo="https://images.pluto.tv/channels/645d1abbe1979c0008779d5a/colorLogoPNG.png" group-title="Misterio y Crimen",Archivos Extraterrestres
 https://jmp2.uk/plu-645d1abbe1979c0008779d5a.m3u8
-#EXTINF:-1 tvg-id="SonyChannel.ar@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png" group-title="Series y Entretenimiento",Sony Channel (1080p)
+#EXTINF:-1 tvg-id="SonyChannel.ar@SD" tvg-logo="https://www.tvlogo.org/world-latin-america/sony-channel-lam.png" group-title="Series y Entretenimiento",Sony Channel (1080p)
 http://138.121.15.230:9002/SONY/index.m3u8
-#EXTINF:-1 tvg-id="UniversalTVLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/960px-Universal_TV_logo.svg.png" group-title="Series y Entretenimiento",Universal TV Latin America (1080p)
+#EXTINF:-1 tvg-id="UniversalTVLatinAmerica.us@Panregional" tvg-logo="https://www.tvlogo.org/argentina/universal-tv-ar.png" group-title="Series y Entretenimiento",Universal TV Latin America (1080p)
 http://138.121.15.230:9002/UNIVERSAL-CHANNEL/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Series y Entretenimiento",Televisa Telenovelas
+#EXTINF:-1 tvg-id="" tvg-logo="https://www.tvlogo.org/world-latin-america/tlnovelas-lam.png" group-title="Series y Entretenimiento",Televisa Telenovelas
 https://televisa-televisa-1-it.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ComedyCentralenEspanol.us@SD" tvg-logo="https://i.imgur.com/6xTD3G8.png" group-title="Series y Entretenimiento",Comedy Central en español
 https://jmp2.uk/plu-5cf96dad1652631e36d43320.m3u8
-#EXTINF:-1 tvg-id="AELatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png" group-title="Series y Entretenimiento",A&E Latin America (1080p)
+#EXTINF:-1 tvg-id="AELatinAmerica.us@Panregional" tvg-logo="https://www.tvlogo.org/argentina/a-and-e-ar.png" group-title="Series y Entretenimiento",A&E Latin America (1080p)
 http://138.121.15.230:9002/A&E/index.m3u8
 #EXTINF:-1 tvg-id="BBCNews.uk@LatinAmerica" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BBC_NEWS/images/LOGO_HD/image.png" group-title="Series y Entretenimiento",BBC News Latin America (720p)
 http://138.121.15.230:9002/BBC-NEWS/index.m3u8
@@ -324,15 +324,15 @@ https://jmp2.uk/plu-60c343007bcabe0007242aa6.m3u8
 https://jmp2.uk/plu-5f1acd36779de70007a680d1.m3u8
 #EXTINF:-1 tvg-id="Elencantadordeperros.us@Spain" tvg-logo="https://i.imgur.com/hYqjQ1n.png" group-title="Series y Entretenimiento",El encantador de perros
 https://jmp2.uk/plu-60e45687313c5f0007bc8e94.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Series y Entretenimiento",The Walking Dead by AMC (720p)
+#EXTINF:-1 tvg-id="" tvg-logo="https://images.pluto.tv/channels/678aa0b3680721c77c5035dd/colorLogoPNG.png" group-title="Series y Entretenimiento",The Walking Dead by AMC (720p)
 https://jmp2.uk/plu-678aa104680721c77c506746.m3u8
 #EXTINF:-1 tvg-id="SonyOneBlacklist.fr@HD" tvg-logo="https://i.imgur.com/uJC8rXr.png" group-title="Series y Entretenimiento",Sony One Blacklist (1080p)
 https://06cb85ad6ccb4a6b97f561e62d16ad3f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-822-FR-SONYONETHEBLACKLIST-LG_FR/playlist.m3u8
 #EXTINF:-1 tvg-id="France24.fr@Spanish" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png" group-title="Series y Entretenimiento",France 24 Español (1080p)
 https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8
-#EXTINF:-1 tvg-id="HistoryLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="Documentales",History Latin America (1080p)
+#EXTINF:-1 tvg-id="HistoryLatinAmerica.us@Panregional" tvg-logo="https://www.tvlogo.org/world-latin-america/history-channel-lam.png" group-title="Documentales",History Latin America (1080p)
 http://138.121.15.230:9002/HISTORY-CHANNEL/index.m3u8
-#EXTINF:-1 tvg-id="History2LatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/500px-History2_logo_%282022%29.svg.png" group-title="Documentales",History 2 Latin America (1080p)
+#EXTINF:-1 tvg-id="History2LatinAmerica.us@Panregional" tvg-logo="https://www.tvlogo.org/world-latin-america/history-channel-2-lam.png" group-title="Documentales",History 2 Latin America (1080p)
 http://138.121.15.230:9002/HISTORY-2/index.m3u8
 #DESACTIVADO:#EXTINF:-1 tvg-id="NationalGeographicWild.in@HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NAT_GEO_WILD/images/LOGO_HD/image.png" group-title="Documentales",National Geographic Wild HD (1080p)
 #DESACTIVADO:http://149.71.34.166:8002/play/a012/index.m3u8
@@ -342,7 +342,7 @@ https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEar
 https://jmp2.uk/plu-67517f923a61d40008c451f0.m3u8
 #EXTINF:-1 tvg-id="Historia.es@SD" tvg-logo="https://i.imgur.com/VUy8xIG.png" group-title="Documentales",Historia (1080p)
 https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Documentales",Curiosity Animales (1080p)
+#EXTINF:-1 tvg-id="" tvg-logo="https://companieslogo.com/img/orig/CURI_BIG.D-358e9fc1.png?t=1720244491" group-title="Documentales",Curiosity Animales (1080p)
 https://d2j2obpavpuw3t.cloudfront.net/CuriosityAnimales.m3u8
 #EXTINF:-1 tvg-id="BBCTravel.us@Germany" tvg-logo="https://i.imgur.com/QiuYWs9.png" group-title="Documentales",BBC Travel
 https://jmp2.uk/plu-60e4519e6873180007d3cddb.m3u8
@@ -360,16 +360,16 @@ https://jmp2.uk/plu-652e922db4b047000825f975.m3u8
 https://5fc584f3f19c9.streamlock.net/canal22/smil:canal22.smil/playlist.m3u8
 #DESACTIVADO:#EXTINF:-1 tvg-id="Capital21.mx@SD" tvg-logo="https://i.imgur.com/8ign49i.png" group-title="México",Capital 21 (1080p) [Not 24/7]
 #DESACTIVADO:https://video.cdmx.gob.mx/redes/stream.m3u8
-#EXTINF:-1 tvg-id="AztecaInternacional.mx@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/Azteca_Internacional_logo_2023.png" group-title="México",Azteca Internacional (1080p)
+#EXTINF:-1 tvg-id="AztecaInternacional.mx@SD" tvg-logo="https://www.tvlogo.org/world-latin-america/azteca-international-lam.png" group-title="México",Azteca Internacional (1080p)
 https://azt-mun.otteravision.com/azt/mun/mun.m3u8
-#DESACTIVADO:#EXTINF:-1 tvg-id="TelefeBuenosAires.ar@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="Televisión Latina",Telefe Buenos Aires (1080p)
+#DESACTIVADO:#EXTINF:-1 tvg-id="TelefeBuenosAires.ar@SD" tvg-logo="https://www.tvlogo.org/argentina/telefe-ar.png" group-title="Televisión Latina",Telefe Buenos Aires (1080p)
 #DESACTIVADO:http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8
 #EXTINF:-1 tvg-id="TelefeInternacional.ar@SD" tvg-logo="https://i.imgur.com/HNcCX3h.png" group-title="Televisión Latina",Telefe Internacional (576p)
 http://190.108.83.69:8000/play/a08l/index.m3u8
 #DESACTIVADO:#EXTINF:-1 tvg-id="A24.ar@SD" tvg-logo="https://i.imgur.com/LnXQkIU.png" http-user-agent="Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36" group-title="Televisión Latina",A24 (720p)
 #DESACTIVADO:#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 #DESACTIVADO:https://g5.vxral-slo.transport.edge-access.net/a12/ngrp:a24-100056_all/playlist.m3u8?sense=true
-#EXTINF:-1 tvg-id="Canal26.ar@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Canal_26_logo_%282022%29.svg/500px-Canal_26_logo_%282022%29.svg.png" group-title="Televisión Latina",Canal 26 (1080p)
+#EXTINF:-1 tvg-id="Canal26.ar@SD" tvg-logo="https://www.tvlogo.org/argentina/canal-26-ar.png" group-title="Televisión Latina",Canal 26 (1080p)
 https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
 #DESACTIVADO:#EXTINF:-1 tvg-id="TVN.cl@SD" tvg-logo="https://i.imgur.com/3FKZHL4.png" group-title="Televisión Latina",TVN (1080p)
 #DESACTIVADO:http://45.162.193.35/TVN/index.m3u8
@@ -379,13 +379,13 @@ https://origin.dpsgo.com/ssai/event/GI-9cp_bT8KcerLpZwkuhw/master.m3u8
 https://origin.dpsgo.com/ssai/event/Nftd0fM2SXasfDlRphvUsg/master.m3u8
 #DESACTIVADO:#EXTINF:-1 tvg-id="NETTV.ar@SD" tvg-logo="https://i.imgur.com/IhJ0BjF.png" group-title="Televisión Latina",NET TV (720p)
 #DESACTIVADO:http://45.134.141.161:2200/ARG/Net_TV/index.m3u8
-#DESACTIVADO:#EXTINF:-1 tvg-id="BravoTV.ar@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5e/Bravotv.png" group-title="Televisión Latina",Bravo TV (1080p)
+#DESACTIVADO:#EXTINF:-1 tvg-id="BravoTV.ar@SD" tvg-logo="https://www.tvlogo.org/united-states/bravo-us.png" group-title="Televisión Latina",Bravo TV (1080p)
 #DESACTIVADO:https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/bravo/bravo.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ArgentinisimaSatelital.ar@SD" tvg-logo="https://i.imgur.com/xFgJawa.png" group-title="Televisión Latina",Argentinísima Satelital (540p)
 https://stream1.sersat.com/hls/argentinisima.m3u8
 #EXTINF:-1 tvg-id="CanalShowsport.ar@SD" tvg-logo="https://i.imgur.com/0L9tW3Z.png" group-title="Televisión Latina",Canal Showsport (720p)
 https://livestream.lumpentv.com.ar/hls/lumpen.m3u8
-#EXTINF:-1 group-title="Televisión Latina",District of Columbia Network (DCN) (1080p)
+#EXTINF:-1 group-title="Televisión Latina" tvg-logo="https://i.imgur.com/GGZ8BQ8.png",District of Columbia Network (DCN) (1080p)
 https://video.oct.dc.gov/out/u/DCN.m3u8
 #DESACTIVADO:#EXTINF:-1 tvg-id="DW.de@Espanol" tvg-logo="https://i.imgur.com/8MRNFb9.png" group-title="Entretenimiento",DW Español (1080p)
 #DESACTIVADO:http://177.234.249.178:8888/DW/index.m3u8
@@ -393,7 +393,7 @@ https://video.oct.dc.gov/out/u/DCN.m3u8
 #DESACTIVADO:http://177.234.249.178:8888/EL-GOURMET/index.m3u8
 #DESACTIVADO:#EXTINF:-1 tvg-id="Enlace.cr@SD" tvg-logo="https://i.imgur.com/YwUVTmS.png" group-title="Entretenimiento",Enlace (720p)
 #DESACTIVADO:http://177.234.249.178:8888/ENLACE/index.m3u8
-#DESACTIVADO:#EXTINF:-1 tvg-id="MTVLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="Series y Entretenimiento",MTV Latin America (1080p)
+#DESACTIVADO:#EXTINF:-1 tvg-id="MTVLatinAmerica.us@Panregional" tvg-logo="https://www.tvlogo.org/argentina/mtv-ar.png" group-title="Series y Entretenimiento",MTV Latin America (1080p)
 #DESACTIVADO:http://177.234.249.178:8888/MTV/index.m3u8
 #DESACTIVADO:#EXTINF:-1 tvg-id="ATV.pe@Plus" tvg-logo="https://i.imgur.com/eUzYZfg.png" group-title="Televisión Latina",ATV+ (1080p)
 #DESACTIVADO:http://177.234.249.178:8888/ATV/index.m3u8
