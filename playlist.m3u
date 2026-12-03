@@ -50,8 +50,6 @@ http://74.208.164.185:8081/canal/1.m3u8
 http://74.208.164.185:8081/canal/2.m3u8
 #EXTINF:-1 tvg-id="Canal3" tvg-logo="https://www.tvlogo.org/world-latin-america/dsports-plus-lam.png" group-title="Canales",DirecTV Sports Plus
 http://74.208.164.185:8081/canal/3.m3u8
-#EXTINF:-1 tvg-id="Canal4" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-lam.png" group-title="Canales",ESPN
-http://74.208.164.185:8081/canal/4.m3u8
 #EXTINF:-1 tvg-id="Canal5" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-2-lam.png" group-title="Canales",ESPN 2
 http://74.208.164.185:8081/canal/5.m3u8
 #EXTINF:-1 tvg-id="Canal6" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-3-lam.png" group-title="Canales",ESPN 3
