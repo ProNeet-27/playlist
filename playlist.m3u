@@ -34,9 +34,9 @@ https://avm.ecuamedia.net/educatv/live/playlist.m3u8
 
 
 #PRONEET_INICIO_EVENTO
-#EXTINF:-1 tvg-id="Evento1" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-2-lam.png" group-title="Eventos",Deportivo San Pedro vs Mixco Liga Nacional
+#EXTINF:-1 tvg-id="Evento1" tvg-logo="https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3c6.png" group-title="Eventos",Deportivo San Pedro vs Mixco Liga Nacional
 http://74.208.164.185:8081/evento/1.m3u8
-#EXTINF:-1 tvg-id="Evento2" tvg-logo="https://raw.githubusercontent.com/ProNeet-27/tv-logo/main/Premierleague.png" group-title="Eventos",Tottenham vs Fulham | Premier League
+#EXTINF:-1 tvg-id="Evento2" tvg-logo="https://www.campeonatochileno.cl/wp-content/uploads/2025/01/prov-1-e1737663508195.png" group-title="Eventos",Coquimbo Unido vs Universidad de Chile | Copa Chile
 http://74.208.164.185:8081/evento/2.m3u8
 #PRONEET_FIN_EVENTO
 
