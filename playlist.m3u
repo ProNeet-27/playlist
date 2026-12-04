@@ -76,8 +76,6 @@ http://74.208.164.185:8081/canal/13.m3u8
 http://74.208.164.185:8081/canal/14.m3u8
 #EXTINF:-1 tvg-id="Canal15" tvg-logo="https://www.tvlogo.org/world-latin-america/fox-sports-lam.png" group-title="Canales",FOX Sports
 http://74.208.164.185:8081/canal/15.m3u8
-#EXTINF:-1 tvg-id="Canal16" tvg-logo="https://www.tvlogo.org/world-latin-america/fox-sports-2-lam.png" group-title="Canales",FOX Sports 2
-http://74.208.164.185:8081/canal/16.m3u8
 #EXTINF:-1 tvg-id="Canal17" tvg-logo="https://www.tvlogo.org/world-latin-america/fox-sports-3-lam.png" group-title="Canales",FOX Sports 3
 http://74.208.164.185:8081/canal/17.m3u8
 #EXTINF:-1 tvg-id="Canal18" tvg-logo="https://www.tvlogo.org/world-latin-america/fox-sports-lam.png" group-title="Canales",FOX Sports México
