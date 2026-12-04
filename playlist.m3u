@@ -34,16 +34,6 @@ https://avm.ecuamedia.net/educatv/live/playlist.m3u8
 
 
 #PRONEET_INICIO_EVENTO
-#EXTINF:-1 tvg-id="Evento6" tvg-logo="https://raw.githubusercontent.com/ProNeet-27/tv-logo/main/Ligamx.png" group-title="Eventos",Monterrey vs Chivas | Liga MX
-http://74.208.164.185:8081/evento/6.m3u8
-#EXTINF:-1 tvg-id="Evento7" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" group-title="Eventos",Portland Trail Blazers vs Utah Jazz | NBA
-http://74.208.164.185:8081/evento/7.m3u8
-#EXTINF:-1 tvg-id="Evento8" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" group-title="Eventos",Seattle Kraken vs Dallas Stars | NHL
-http://74.208.164.185:8081/evento/8.m3u8
-#EXTINF:-1 tvg-id="Evento10" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" group-title="Eventos",Los Angeles Kings vs Minnesota Wild | NHL
-http://74.208.164.185:8081/evento/10.m3u8
-#EXTINF:-1 tvg-id="Evento12" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" group-title="Eventos",Vegas Golden Knights vs Utah Mammoth | NHL
-http://74.208.164.185:8081/evento/12.m3u8
 #PRONEET_FIN_EVENTO
 
 
