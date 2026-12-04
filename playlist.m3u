@@ -34,10 +34,28 @@ https://avm.ecuamedia.net/educatv/live/playlist.m3u8
 
 
 #PRONEET_INICIO_EVENTO
-#EXTINF:-1 tvg-id="Evento1" tvg-logo="https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3c6.png" group-title="Eventos",Deportivo San Pedro vs Mixco Liga Nacional
+#EXTINF:-1 tvg-id="Evento1" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" group-title="Eventos",Calgary Flames vs Buffalo Sabres | NHL
 http://74.208.164.185:8081/evento/1.m3u8
-#EXTINF:-1 tvg-id="Evento2" tvg-logo="https://www.campeonatochileno.cl/wp-content/uploads/2025/01/prov-1-e1737663508195.png" group-title="Eventos",Coquimbo Unido vs Universidad de Chile | Copa Chile
+#EXTINF:-1 tvg-id="Evento2" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" group-title="Eventos",Edmonton Oilers vs Washington Capitals | NHL
 http://74.208.164.185:8081/evento/2.m3u8
+#EXTINF:-1 tvg-id="Evento3" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" group-title="Eventos",Nashville Predators vs Chicago Blackhawks | NHL
+http://74.208.164.185:8081/evento/3.m3u8
+#EXTINF:-1 tvg-id="Evento4" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" group-title="Eventos",Miami Heat vs Washington Wizards | NBA
+http://74.208.164.185:8081/evento/4.m3u8
+#EXTINF:-1 tvg-id="Evento5" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" group-title="Eventos",Philadelphia Flyers vs New York Islanders | NHL
+http://74.208.164.185:8081/evento/5.m3u8
+#EXTINF:-1 tvg-id="Evento6" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" group-title="Eventos",Ottawa Senators vs New Jersey Devils | NHL
+http://74.208.164.185:8081/evento/6.m3u8
+#EXTINF:-1 tvg-id="Evento7" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" group-title="Eventos",Toronto Maple Leafs vs Florida Panthers | NHL
+http://74.208.164.185:8081/evento/7.m3u8
+#EXTINF:-1 tvg-id="Evento8" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" group-title="Eventos",New York Rangers vs San Jose Sharks | NHL
+http://74.208.164.185:8081/evento/8.m3u8
+#EXTINF:-1 tvg-id="Evento9" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" group-title="Eventos",Detroit Red Wings vs Colorado Avalanche | NHL
+http://74.208.164.185:8081/evento/9.m3u8
+#EXTINF:-1 tvg-id="Evento10" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" group-title="Eventos",Carolina Hurricanes vs Columbus Blue Jackets | NHL
+http://74.208.164.185:8081/evento/10.m3u8
+#EXTINF:-1 tvg-id="Evento11" tvg-logo="https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3c6.png" group-title="Eventos",LD Liverpool de Montevideo vs Peñarol Primera División de Uruguay
+http://74.208.164.185:8081/evento/11.m3u8
 #PRONEET_FIN_EVENTO
 
 
