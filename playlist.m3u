@@ -40,6 +40,12 @@ http://74.208.164.185:8081/evento/1.m3u8
 http://74.208.164.185:8081/evento/2.m3u8
 #EXTINF:-1 tvg-id="Evento3" tvg-logo="https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3c6.png" group-title="Eventos",Universitario vs Sport Huancayo Liga 1
 http://74.208.164.185:8081/evento/3.m3u8
+#EXTINF:-1 tvg-id="Evento4" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" group-title="Eventos",Dallas Mavericks vs San Antonio Spurs | NBA
+http://74.208.164.185:8081/evento/4.m3u8
+#EXTINF:-1 tvg-id="Evento5" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" group-title="Eventos",Vancouver Canucks vs Buffalo Sabres | NHL
+http://74.208.164.185:8081/evento/5.m3u8
+#EXTINF:-1 tvg-id="Evento6" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" group-title="Eventos",St. Louis Blues vs Chicago Blackhawks | NHL
+http://74.208.164.185:8081/evento/6.m3u8
 #PRONEET_FIN_EVENTO
 
 
