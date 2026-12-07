@@ -38,6 +38,44 @@ https://avm.ecuamedia.net/educatv/live/playlist.m3u8
 
 
 #PRONEET_INICIO_CANAL
+#EXTINF:-1 tvg-id="Canal1" tvg-logo="https://www.tvlogo.org/world-latin-america/dsports-lam.png" group-title="Canales",DirecTV Sports
+http://74.208.164.185:8081/canal/1.m3u8
+#EXTINF:-1 tvg-id="Canal2" tvg-logo="https://www.tvlogo.org/world-latin-america/dsports2-lam.png" group-title="Canales",DirecTV Sports 2
+http://74.208.164.185:8081/canal/2.m3u8
+#EXTINF:-1 tvg-id="Canal3" tvg-logo="https://www.tvlogo.org/world-latin-america/dsports-plus-lam.png" group-title="Canales",DirecTV Sports Plus
+http://74.208.164.185:8081/canal/3.m3u8
+#EXTINF:-1 tvg-id="Canal4" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-lam.png" group-title="Canales",ESPN
+http://74.208.164.185:8081/canal/4.m3u8
+#EXTINF:-1 tvg-id="Canal5" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-2-lam.png" group-title="Canales",ESPN 2
+http://74.208.164.185:8081/canal/5.m3u8
+#EXTINF:-1 tvg-id="Canal6" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-3-lam.png" group-title="Canales",ESPN 3
+http://74.208.164.185:8081/canal/6.m3u8
+#EXTINF:-1 tvg-id="Canal7" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-5-lam.png" group-title="Canales",ESPN 5
+http://74.208.164.185:8081/canal/7.m3u8
+#EXTINF:-1 tvg-id="Canal8" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-6-lam.png" group-title="Canales",ESPN 6
+http://74.208.164.185:8081/canal/8.m3u8
+#EXTINF:-1 tvg-id="Canal9" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-7-lam.png" group-title="Canales",ESPN 7
+http://74.208.164.185:8081/canal/9.m3u8
+#EXTINF:-1 tvg-id="Canal11" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-lam.png" group-title="Canales",ESPN México
+http://74.208.164.185:8081/canal/11.m3u8
+#EXTINF:-1 tvg-id="Canal12" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-2-lam.png" group-title="Canales",ESPN 2 México
+http://74.208.164.185:8081/canal/12.m3u8
+#EXTINF:-1 tvg-id="Canal13" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-3-lam.png" group-title="Canales",ESPN 3 México
+http://74.208.164.185:8081/canal/13.m3u8
+#EXTINF:-1 tvg-id="Canal14" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-4-lam.png" group-title="Canales",ESPN 4 México
+http://74.208.164.185:8081/canal/14.m3u8
+#EXTINF:-1 tvg-id="Canal15" tvg-logo="https://www.tvlogo.org/world-latin-america/fox-sports-lam.png" group-title="Canales",FOX Sports
+http://74.208.164.185:8081/canal/15.m3u8
+#EXTINF:-1 tvg-id="Canal17" tvg-logo="https://www.tvlogo.org/world-latin-america/fox-sports-3-lam.png" group-title="Canales",FOX Sports 3
+http://74.208.164.185:8081/canal/17.m3u8
+#EXTINF:-1 tvg-id="Canal18" tvg-logo="https://www.tvlogo.org/world-latin-america/fox-sports-lam.png" group-title="Canales",FOX Sports México
+http://74.208.164.185:8081/canal/18.m3u8
+#EXTINF:-1 tvg-id="Canal21" tvg-logo="https://www.lyngsat.com/logo/tv/ll/liga-1-max-pe.png" group-title="Canales",Liga 1 Max
+http://74.208.164.185:8081/canal/21.m3u8
+#EXTINF:-1 tvg-id="Canal22" tvg-logo="https://www.tvlogo.org/mexico/tudn-mx.png" group-title="Canales",TUDN
+http://74.208.164.185:8081/canal/22.m3u8
+#EXTINF:-1 tvg-id="Canal23" tvg-logo="https://www.tvlogo.org/argentina/tyc-sports-ar.png" group-title="Canales",TyC Sports
+http://74.208.164.185:8081/canal/23.m3u8
 #PRONEET_FIN_CANAL
 
 #EXTINF:-1 tvg-id="FoxSports1.us@HD" tvg-logo="https://i.imgur.com/O9BapV9.png" group-title="Deportes",Fox Sports 1 (1080p)
