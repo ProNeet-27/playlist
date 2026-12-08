@@ -34,8 +34,6 @@ https://avm.ecuamedia.net/educatv/live/playlist.m3u8
 
 
 #PRONEET_INICIO_EVENTO
-#EXTINF:-1 tvg-id="Evento1" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" group-title="Eventos",Vancouver Canucks vs Washington Capitals | NHL
-http://74.208.164.185:8081/evento/1.m3u8
 #PRONEET_FIN_EVENTO
 
 
