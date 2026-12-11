@@ -46,12 +46,12 @@ http://74.208.164.185:8081/evento/2.m3u8
 http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://www.tvlogo.org/world-latin-america/fox-sports-lam.png" group-title="Deportes",FOX Sports (1080p)
 https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8
-#EXTINF:-1 tvg-id="ESPN.br@SD" tvg-logo="https://1000marcas.net/wp-content/uploads/2020/02/logo-ESPN-1280x768.png" group-title="Deportes",ESPN (1080p)
-http://181.78.197.59:8000/play/a07z/index.m3u8
-#EXTINF:-1 tvg-id="ESPN3.br@SD" tvg-logo="https://e7.pngegg.com/pngimages/20/364/png-clipart-espn3-watchespn-espn-com-streaming-media-espn-3-television-text.png" group-title="Deportes",ESPN 3 (720p)
-http://181.78.197.59:8000/play/a081/index.m3u8
-#EXTINF:-1 tvg-id="ESPN4.br@SD" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-4-lam.png" group-title="Deportes",ESPN 4 (1080p)
-http://181.78.197.59:8000/play/a07n/index.m3u8
+#DESACTIVADO:#EXTINF:-1 tvg-id="ESPN.br@SD" tvg-logo="https://1000marcas.net/wp-content/uploads/2020/02/logo-ESPN-1280x768.png" group-title="Deportes",ESPN (1080p)
+#DESACTIVADO:http://181.78.197.59:8000/play/a07z/index.m3u8
+#DESACTIVADO:#EXTINF:-1 tvg-id="ESPN3.br@SD" tvg-logo="https://e7.pngegg.com/pngimages/20/364/png-clipart-espn3-watchespn-espn-com-streaming-media-espn-3-television-text.png" group-title="Deportes",ESPN 3 (720p)
+#DESACTIVADO:http://181.78.197.59:8000/play/a081/index.m3u8
+#DESACTIVADO:#EXTINF:-1 tvg-id="ESPN4.br@SD" tvg-logo="https://www.tvlogo.org/world-latin-america/espn-4-lam.png" group-title="Deportes",ESPN 4 (1080p)
+#DESACTIVADO:http://181.78.197.59:8000/play/a07n/index.m3u8
 #DESACTIVADO:#EXTINF:-1 tvg-id="ESPNDeportes.us@SD" tvg-logo="https://www.tvlogo.org/united-states/espn-deportes-us.png" group-title="Deportes",ESPN Deportes (720p)
 #DESACTIVADO:http://40.160.24.58/ESPN_DEPORTES/index.m3u8
 #DESACTIVADO:#EXTINF:-1 tvg-id="ESPNU.us@SD" tvg-logo="https://i.imgur.com/HiBrysh.png" group-title="Deportes",ESPNU (720p)
@@ -297,8 +297,8 @@ https://origin.dpsgo.com/ssai/event/Nftd0fM2SXasfDlRphvUsg/master.m3u8
 #DESACTIVADO:https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/bravo/bravo.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ArgentinisimaSatelital.ar@SD" tvg-logo="https://i.imgur.com/xFgJawa.png" group-title="Televisión Latina",Argentinísima Satelital (540p)
 https://stream1.sersat.com/hls/argentinisima.m3u8
-#EXTINF:-1 tvg-id="CanalShowsport.ar@SD" tvg-logo="https://i.imgur.com/0L9tW3Z.png" group-title="Televisión Latina",Canal Showsport (720p)
-https://livestream.lumpentv.com.ar/hls/lumpen.m3u8
+#DESACTIVADO:#EXTINF:-1 tvg-id="CanalShowsport.ar@SD" tvg-logo="https://i.imgur.com/0L9tW3Z.png" group-title="Televisión Latina",Canal Showsport (720p)
+#DESACTIVADO:https://livestream.lumpentv.com.ar/hls/lumpen.m3u8
 #EXTINF:-1 group-title="Televisión Latina" tvg-logo="https://i.imgur.com/GGZ8BQ8.png",District of Columbia Network (DCN) (1080p)
 https://video.oct.dc.gov/out/u/DCN.m3u8
 #DESACTIVADO:#EXTINF:-1 tvg-id="DW.de@Espanol" tvg-logo="https://i.imgur.com/8MRNFb9.png" group-title="Entretenimiento",DW Español (1080p)
