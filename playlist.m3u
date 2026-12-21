@@ -118,8 +118,8 @@ https://amg01796-amg01796c8-rakuten-es-5333.playouts.now.amagi.tv/playlist/amg01
 https://jmp2.uk/plu-632c6df43d2bc5000751f621.m3u8
 #EXTINF:-1 tvg-id="Daria.de@FR" tvg-logo="https://images.pluto.tv/channels/6683b680efa2a10008e8a393/colorLogoPNG.png" group-title="Infantiles",Daria
 https://jmp2.uk/plu-6683b680efa2a10008e8a393.m3u8
-#DESACTIVADO:#EXTINF:-1 tvg-id="BabyTV.uk@LatinAmerica" tvg-logo="https://i.imgur.com/4BDJ5FT.png" group-title="Infantiles",BabyTV Latin America (720p)
-#DESACTIVADO:http://138.121.15.230:9002/BABY-TV/index.m3u8
+#EXTINF:-1 tvg-id="BabyTV.uk@LatinAmerica" tvg-logo="https://i.imgur.com/4BDJ5FT.png" group-title="Infantiles",BabyTV Latin America (720p)
+http://138.121.15.230:9002/BABY-TV/index.m3u8
 #DESACTIVADO:#EXTINF:-1 tvg-id="CineSony.us@SD" tvg-logo="https://i.imgur.com/bZWoDTg.png" group-title="Películas",Cine Sony (1080p)
 #DESACTIVADO:http://177.234.249.178:8888/SONY-MOVIES/index.m3u8
 #DESACTIVADO:#EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us@SD" tvg-logo="https://www.lyngsat.com/logo/tv/ss/sony-movies-us-uk.png" group-title="Películas",Sony Movies Latin America (720p)
@@ -132,14 +132,14 @@ https://jmp2.uk/plu-68d566603d3a9580eb461251.m3u8
 #DESACTIVADO:http://45.162.193.35/STUDIO-UNIVERSAL/index.m3u8
 #DESACTIVADO:#EXTINF:-1 tvg-id="AMCLatinAmerica.us@Panregional" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/amc-ar.png" group-title="Películas",AMC Latin America (1080p)
 #DESACTIVADO:http://45.162.193.35/AMC/index.m3u8
-#DESACTIVADO:#EXTINF:-1 tvg-id="AXNLatinAmerica.us@CentralAmerica" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/axn-ar.png" group-title="Películas",AXN Latin America (1080p)
-#DESACTIVADO:http://138.121.15.230:9002/AXN/index.m3u8
+#EXTINF:-1 tvg-id="AXNLatinAmerica.us@CentralAmerica" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/axn-ar.png" group-title="Películas",AXN Latin America (1080p)
+http://138.121.15.230:9002/AXN/index.m3u8
 #DESACTIVADO:#EXTINF:-1 tvg-id="StarChannelLatinAmerica.us@Panregional" tvg-logo="https://www.tvlogo.org/world-latin-america/star-channel-lam.png" group-title="Películas",Star Channel Latin America (1080p)
 #DESACTIVADO:http://45.162.193.35/STAR_CHANNEL/index.m3u8
 #DESACTIVADO:#EXTINF:-1 tvg-id="FXLatinAmerica.us@Panregional" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/fx-ar.png" group-title="Películas",FX Latin America (1080p)
 #DESACTIVADO:http://45.162.193.35/FX/index.m3u8
-#DESACTIVADO:#EXTINF:-1 tvg-id="Cinecanal.us@Pacific" tvg-logo="https://www.tvlogo.org/world-latin-america/cine-canal-lam.png" group-title="Películas",Cinecanal Pacific (1080p)
-#DESACTIVADO:http://138.121.15.230:9002/CINECANAL/index.m3u8
+#EXTINF:-1 tvg-id="Cinecanal.us@Pacific" tvg-logo="https://www.tvlogo.org/world-latin-america/cine-canal-lam.png" group-title="Películas",Cinecanal Pacific (1080p)
+http://138.121.15.230:9002/CINECANAL/index.m3u8
 #DESACTIVADO:#EXTINF:-1 tvg-id="Cinecanal.us@South" tvg-logo="https://www.tvlogo.org/world-latin-america/cine-canal-lam.png" group-title="Películas",Cinecanal South (1080p)
 #DESACTIVADO:http://45.162.193.35/CINECANAL/index.m3u8
 #DESACTIVADO:#EXTINF:-1 tvg-id="CineMexicano.us@SD" tvg-logo="https://i.imgur.com/BhHKphL.png" group-title="Películas",Cine Mexicano (1080p)
@@ -208,18 +208,18 @@ https://jmp2.uk/plu-5f9992c685a2a80007fa414a.m3u8
 https://jmp2.uk/plu-5f4d3696d938c900072679fd.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://images.pluto.tv/channels/645d1abbe1979c0008779d5a/colorLogoPNG.png" group-title="Misterio y Crimen",Archivos Extraterrestres
 https://jmp2.uk/plu-645d1abbe1979c0008779d5a.m3u8
-#DESACTIVADO:#EXTINF:-1 tvg-id="SonyChannel.ar@SD" tvg-logo="https://www.tvlogo.org/world-latin-america/sony-channel-lam.png" group-title="Series y Entretenimiento",Sony Channel (1080p)
-#DESACTIVADO:http://138.121.15.230:9002/SONY/index.m3u8
-#DESACTIVADO:#EXTINF:-1 tvg-id="UniversalTVLatinAmerica.us@Panregional" tvg-logo="https://www.tvlogo.org/argentina/universal-tv-ar.png" group-title="Series y Entretenimiento",Universal TV Latin America (1080p)
-#DESACTIVADO:http://138.121.15.230:9002/UNIVERSAL-CHANNEL/index.m3u8
+#EXTINF:-1 tvg-id="SonyChannel.ar@SD" tvg-logo="https://www.tvlogo.org/world-latin-america/sony-channel-lam.png" group-title="Series y Entretenimiento",Sony Channel (1080p)
+http://138.121.15.230:9002/SONY/index.m3u8
+#EXTINF:-1 tvg-id="UniversalTVLatinAmerica.us@Panregional" tvg-logo="https://www.tvlogo.org/argentina/universal-tv-ar.png" group-title="Series y Entretenimiento",Universal TV Latin America (1080p)
+http://138.121.15.230:9002/UNIVERSAL-CHANNEL/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://www.tvlogo.org/world-latin-america/tlnovelas-lam.png" group-title="Series y Entretenimiento",Televisa Telenovelas
 https://televisa-televisa-1-it.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ComedyCentralenEspanol.us@SD" tvg-logo="https://i.imgur.com/6xTD3G8.png" group-title="Series y Entretenimiento",Comedy Central en español
 https://jmp2.uk/plu-5cf96dad1652631e36d43320.m3u8
-#DESACTIVADO:#EXTINF:-1 tvg-id="AELatinAmerica.us@Panregional" tvg-logo="https://www.tvlogo.org/argentina/a-and-e-ar.png" group-title="Series y Entretenimiento",A&E Latin America (1080p)
-#DESACTIVADO:http://138.121.15.230:9002/A&E/index.m3u8
-#DESACTIVADO:#EXTINF:-1 tvg-id="BBCNews.uk@LatinAmerica" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BBC_NEWS/images/LOGO_HD/image.png" group-title="Series y Entretenimiento",BBC News Latin America (720p)
-#DESACTIVADO:http://138.121.15.230:9002/BBC-NEWS/index.m3u8
+#EXTINF:-1 tvg-id="AELatinAmerica.us@Panregional" tvg-logo="https://www.tvlogo.org/argentina/a-and-e-ar.png" group-title="Series y Entretenimiento",A&E Latin America (1080p)
+http://138.121.15.230:9002/A&E/index.m3u8
+#EXTINF:-1 tvg-id="BBCNews.uk@LatinAmerica" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BBC_NEWS/images/LOGO_HD/image.png" group-title="Series y Entretenimiento",BBC News Latin America (720p)
+http://138.121.15.230:9002/BBC-NEWS/index.m3u8
 #EXTINF:-1 tvg-id="PlutoTVNovelasdeMexico.us@LatAm" tvg-logo="https://images.pluto.tv/channels/6474a7958e3c0a0008b97cae/colorLogoPNG_1765475296297.png" group-title="Series y Entretenimiento",Pluto TV Novelas de Mexico
 https://jmp2.uk/plu-6474a7958e3c0a0008b97cae.m3u8
 #EXTINF:-1 tvg-id="PlutoTVTelenovelasClasicas.de@ES" tvg-logo="https://images.pluto.tv/channels/662a69daa0a74e00087a1c72/colorLogoPNG.png" group-title="Series y Entretenimiento",Pluto TV Telenovelas Clasicas
@@ -244,8 +244,8 @@ https://jmp2.uk/plu-678aa104680721c77c506746.m3u8
 https://06cb85ad6ccb4a6b97f561e62d16ad3f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-822-FR-SONYONETHEBLACKLIST-LG_FR/playlist.m3u8
 #EXTINF:-1 tvg-id="France24.fr@Spanish" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png" group-title="Series y Entretenimiento",France 24 Español (1080p)
 https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8
-#DESACTIVADO:#EXTINF:-1 tvg-id="HistoryLatinAmerica.us@Panregional" tvg-logo="https://www.tvlogo.org/world-latin-america/history-channel-lam.png" group-title="Documentales",History Latin America (1080p)
-#DESACTIVADO:http://138.121.15.230:9002/HISTORY-CHANNEL/index.m3u8
+#EXTINF:-1 tvg-id="HistoryLatinAmerica.us@Panregional" tvg-logo="https://www.tvlogo.org/world-latin-america/history-channel-lam.png" group-title="Documentales",History Latin America (1080p)
+http://138.121.15.230:9002/HISTORY-CHANNEL/index.m3u8
 #EXTINF:-1 tvg-id="History2LatinAmerica.us@Panregional" tvg-logo="https://www.tvlogo.org/world-latin-america/history-channel-2-lam.png" group-title="Documentales",History 2 Latin America (1080p)
 http://138.121.15.230:9002/HISTORY-2/index.m3u8
 #DESACTIVADO:#EXTINF:-1 tvg-id="NationalGeographicWild.in@HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NAT_GEO_WILD/images/LOGO_HD/image.png" group-title="Documentales",National Geographic Wild HD (1080p)
@@ -295,10 +295,10 @@ https://origin.dpsgo.com/ssai/event/Nftd0fM2SXasfDlRphvUsg/master.m3u8
 #DESACTIVADO:http://45.134.141.161:2200/ARG/Net_TV/index.m3u8
 #DESACTIVADO:#EXTINF:-1 tvg-id="BravoTV.ar@SD" tvg-logo="https://www.tvlogo.org/united-states/bravo-us.png" group-title="Televisión Latina",Bravo TV (1080p)
 #DESACTIVADO:https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/bravo/bravo.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ArgentinisimaSatelital.ar@SD" tvg-logo="https://i.imgur.com/xFgJawa.png" group-title="Televisión Latina",Argentinísima Satelital (540p)
-https://stream1.sersat.com/hls/argentinisima.m3u8
-#EXTINF:-1 tvg-id="CanalShowsport.ar@SD" tvg-logo="https://i.imgur.com/0L9tW3Z.png" group-title="Televisión Latina",Canal Showsport (720p)
-https://livestream.lumpentv.com.ar/hls/lumpen.m3u8
+#DESACTIVADO:#EXTINF:-1 tvg-id="ArgentinisimaSatelital.ar@SD" tvg-logo="https://i.imgur.com/xFgJawa.png" group-title="Televisión Latina",Argentinísima Satelital (540p)
+#DESACTIVADO:https://stream1.sersat.com/hls/argentinisima.m3u8
+#DESACTIVADO:#EXTINF:-1 tvg-id="CanalShowsport.ar@SD" tvg-logo="https://i.imgur.com/0L9tW3Z.png" group-title="Televisión Latina",Canal Showsport (720p)
+#DESACTIVADO:https://livestream.lumpentv.com.ar/hls/lumpen.m3u8
 #EXTINF:-1 group-title="Televisión Latina" tvg-logo="https://i.imgur.com/GGZ8BQ8.png",District of Columbia Network (DCN) (1080p)
 https://video.oct.dc.gov/out/u/DCN.m3u8
 #DESACTIVADO:#EXTINF:-1 tvg-id="DW.de@Espanol" tvg-logo="https://i.imgur.com/8MRNFb9.png" group-title="Entretenimiento",DW Español (1080p)
