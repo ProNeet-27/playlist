@@ -278,8 +278,8 @@ https://5fc584f3f19c9.streamlock.net/canal22/smil:canal22.smil/playlist.m3u8
 https://azt-mun.otteravision.com/azt/mun/mun.m3u8
 #DESACTIVADO:#EXTINF:-1 tvg-id="TelefeBuenosAires.ar@SD" tvg-logo="https://www.tvlogo.org/argentina/telefe-ar.png" group-title="Televisión Latina",Telefe Buenos Aires (1080p)
 #DESACTIVADO:http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8
-#EXTINF:-1 tvg-id="TelefeInternacional.ar@SD" tvg-logo="https://i.imgur.com/HNcCX3h.png" group-title="Televisión Latina",Telefe Internacional (576p)
-http://190.108.83.69:8000/play/a08l/index.m3u8
+#DESACTIVADO:#EXTINF:-1 tvg-id="TelefeInternacional.ar@SD" tvg-logo="https://i.imgur.com/HNcCX3h.png" group-title="Televisión Latina",Telefe Internacional (576p)
+#DESACTIVADO:http://190.108.83.69:8000/play/a08l/index.m3u8
 #DESACTIVADO:#EXTINF:-1 tvg-id="A24.ar@SD" tvg-logo="https://i.imgur.com/LnXQkIU.png" http-user-agent="Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36" group-title="Televisión Latina",A24 (720p)
 #DESACTIVADO:#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 #DESACTIVADO:https://g5.vxral-slo.transport.edge-access.net/a12/ngrp:a24-100056_all/playlist.m3u8?sense=true
