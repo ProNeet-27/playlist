@@ -126,8 +126,8 @@ http://138.121.15.230:9002/BABY-TV/index.m3u8
 #DESACTIVADO:http://40.160.24.55/SONY_MOVIES/index.m3u8
 #EXTINF:-1 tvg-id="ParamountMovieChannel.us@SD" tvg-logo="https://i.imgur.com/sj5h9bl.png" group-title="Películas",Paramount Movie Channel
 https://jmp2.uk/plu-5cb0cae7a461406ffe3f5213.m3u8
-#DESACTIVADO:#EXTINF:-1 tvg-id="ParamountNetworkdePlutoTV.de@ES" tvg-logo="https://images.pluto.tv/channels/68d566603d3a9580eb461251/colorLogoPNG_1762199133146.png" group-title="Películas",Paramount Network de Pluto TV
-#DESACTIVADO:https://jmp2.uk/plu-68d566603d3a9580eb461251.m3u8
+#EXTINF:-1 tvg-id="ParamountNetworkdePlutoTV.de@ES" tvg-logo="https://images.pluto.tv/channels/68d566603d3a9580eb461251/colorLogoPNG_1762199133146.png" group-title="Películas",Paramount Network de Pluto TV
+https://jmp2.uk/plu-68d566603d3a9580eb461251.m3u8
 #DESACTIVADO:#EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us@Panregional" tvg-logo="https://www.tvlogo.org/world-latin-america/studio-universal-lam.png" group-title="Películas",Studio Universal Latin America (1080p)
 #DESACTIVADO:http://45.162.193.35/STUDIO-UNIVERSAL/index.m3u8
 #DESACTIVADO:#EXTINF:-1 tvg-id="AMCLatinAmerica.us@Panregional" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/amc-ar.png" group-title="Películas",AMC Latin America (1080p)
