@@ -31,10 +31,10 @@ https://avm.ecuamedia.net/educatv/live/playlist.m3u8
 #DESACTIVADO:http://45.224.97.181:9999/RTU/index.m3u8
 #DESACTIVADO:#EXTINF:-1 tvg-id="MajestadTelevision.ec@SD" tvg-logo="https://i.imgur.com/d1GWRnm.png" group-title="Ecuador",Majestad Televisión
 #DESACTIVADO:https://videoserver.tmcreativos.com:19360/majestadtv/majestadtv.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Películas",Vengadores Doomsday (2026) - REMUX — DualMulti
-https://download.11231data.space/dl?k=OCI8XVzHurShqTrUZ0fynfbs450majBRgGQ3BtUcU6qWz7SqNjJ8XCe5Sbh5_WVQllpKOPFytyCg4WTVUbVijrYcD0RpBtwELx1tUhy872VUXEfDnAwNRB_kf36v9xJcuQ-sMaqjZu2V53WYt94HXcT8Sl5HUlg0rZL6jMV3FpoAq78n-vvtJ-cW-2ydEYpC7IgkUzh_TqZxQdfaUK9Ovn4iy9n54NG0l_3rlyscF6APl5O_X-n72ldnnbS6TJ0gMh8M64yOtvML997N6Bm9X5mU416RHvYSwecLke5Id_2DDgyOjRs98UPJn5L0-e2U4BHE_u0NKCu9&back=https%3A%2F%2F11231data.com%2Fdownload%2FwbaKAX
-#EXTINF:-1 tvg-logo="" group-title="Películas",Vengadores Doomsday (2026) - REMUX — DualMulti
-https://download.companygamers09.workers.dev/dl?k=fZO3K9tWG98Mdbz00GZFn4yxKjPDprVx8xImNhcBn5h5J46BQx7ZOMWiNknP9JPsB1lyFNaIe_Gn94PEd2YhjuL0mbJBdU5greTy6AjsnEg5KMBYedsSRnMnxvpY6cZXnDp1LkNektD15cHU5uGcie4OmhxQOcpMew1ZZCnLqOleZ8ERhayIoZYdpCb7A37J7DN9_xAhG53BaeeqOSMCWsYmiE6rUqXBItQawEpuyluoHe1VtVjpB31EaWNHg83kNTZKiBLur6SD73fytasHP_7ghFRrZzwytFlH9JVFlqxFu_vasJruyVNajKlNvQapT-C6S5QlMzwm&back=https%3A%2F%2F11231data.com%2Fdownload%2FwbaKAX
+#DESACTIVADO:#EXTINF:-1 tvg-logo="" group-title="Películas",Vengadores Doomsday (2026) - REMUX — DualMulti
+#DESACTIVADO:https://download.11231data.space/dl?k=OCI8XVzHurShqTrUZ0fynfbs450majBRgGQ3BtUcU6qWz7SqNjJ8XCe5Sbh5_WVQllpKOPFytyCg4WTVUbVijrYcD0RpBtwELx1tUhy872VUXEfDnAwNRB_kf36v9xJcuQ-sMaqjZu2V53WYt94HXcT8Sl5HUlg0rZL6jMV3FpoAq78n-vvtJ-cW-2ydEYpC7IgkUzh_TqZxQdfaUK9Ovn4iy9n54NG0l_3rlyscF6APl5O_X-n72ldnnbS6TJ0gMh8M64yOtvML997N6Bm9X5mU416RHvYSwecLke5Id_2DDgyOjRs98UPJn5L0-e2U4BHE_u0NKCu9&back=https%3A%2F%2F11231data.com%2Fdownload%2FwbaKAX
+#DESACTIVADO:#EXTINF:-1 tvg-logo="" group-title="Películas",Vengadores Doomsday (2026) - REMUX — DualMulti
+#DESACTIVADO:https://download.companygamers09.workers.dev/dl?k=fZO3K9tWG98Mdbz00GZFn4yxKjPDprVx8xImNhcBn5h5J46BQx7ZOMWiNknP9JPsB1lyFNaIe_Gn94PEd2YhjuL0mbJBdU5greTy6AjsnEg5KMBYedsSRnMnxvpY6cZXnDp1LkNektD15cHU5uGcie4OmhxQOcpMew1ZZCnLqOleZ8ERhayIoZYdpCb7A37J7DN9_xAhG53BaeeqOSMCWsYmiE6rUqXBItQawEpuyluoHe1VtVjpB31EaWNHg83kNTZKiBLur6SD73fytasHP_7ghFRrZzwytFlH9JVFlqxFu_vasJruyVNajKlNvQapT-C6S5QlMzwm&back=https%3A%2F%2F11231data.com%2Fdownload%2FwbaKAX
 
 
 #PRONEET_INICIO_EVENTO
@@ -128,8 +128,8 @@ http://138.121.15.230:9002/BABY-TV/index.m3u8
 #DESACTIVADO:http://177.234.249.178:8888/SONY-MOVIES/index.m3u8
 #DESACTIVADO:#EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us@SD" tvg-logo="https://www.lyngsat.com/logo/tv/ss/sony-movies-us-uk.png" group-title="Películas",Sony Movies Latin America (720p)
 #DESACTIVADO:http://40.160.24.55/SONY_MOVIES/index.m3u8
-#DESACTIVADO:#EXTINF:-1 tvg-id="ParamountMovieChannel.us@SD" tvg-logo="https://i.imgur.com/sj5h9bl.png" group-title="Películas",Paramount Movie Channel
-#DESACTIVADO:https://jmp2.uk/plu-5cb0cae7a461406ffe3f5213.m3u8
+#EXTINF:-1 tvg-id="ParamountMovieChannel.us@SD" tvg-logo="https://i.imgur.com/sj5h9bl.png" group-title="Películas",Paramount Movie Channel
+https://jmp2.uk/plu-5cb0cae7a461406ffe3f5213.m3u8
 #DESACTIVADO:#EXTINF:-1 tvg-id="ParamountNetworkdePlutoTV.de@ES" tvg-logo="https://images.pluto.tv/channels/68d566603d3a9580eb461251/colorLogoPNG_1762199133146.png" group-title="Películas",Paramount Network de Pluto TV
 #DESACTIVADO:https://jmp2.uk/plu-68d566603d3a9580eb461251.m3u8
 #DESACTIVADO:#EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us@Panregional" tvg-logo="https://www.tvlogo.org/world-latin-america/studio-universal-lam.png" group-title="Películas",Studio Universal Latin America (1080p)
@@ -319,5 +319,5 @@ https://video.oct.dc.gov/out/u/DCN.m3u8
 #DESACTIVADO:http://177.234.249.178:8888/PANAMERICANA/index.m3u8
 #DESACTIVADO:#EXTINF:-1 tvg-id="TelemundoInternacional.us@SD" tvg-logo="https://i.imgur.com/j2O4ndp.png" group-title="Televisión Latina",Telemundo Internacional (1080p)
 #DESACTIVADO:http://177.234.249.178:8888/TELEMUNDO/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Películas",Vengadores: Doomsday (2026)
-https://download.11231data.space/dl?k=sYxlMQwNZKA3tTblxr8NcC-gYaxti-pG3OWW6Ys9atlQz7Ek0srvHYz9XFjLPaOPMeaIxQGOAZ7zub255YAJmQfu2VVb24-6dWfEh9cDsv_ODliXy3w6M8YUa6xxEADUHiRtu7gt15D-eLONp0tPvlZwZMJKUaxBAX41EgOd7TiPa1st3MXhDwKXQLGij0IbxHdljdW4ijmCICMY4rcPI5EjsVBg0f3549Se5RK_bImDh8_VVxmrYfd9DldKzQdxVGkAMzFjkUbuhY8WRAzs3bOnS3aFE2f_9-VYiTy31Nn7cGtFYh74f6GXq_NwdFH2NwXrZvbN-YwB&back=https%3A%2F%2F11231data.com%2Fdownload%2FwbaKAX
+#DESACTIVADO:#EXTINF:-1 tvg-logo="" group-title="Películas",Vengadores: Doomsday (2026)
+#DESACTIVADO:https://download.11231data.space/dl?k=sYxlMQwNZKA3tTblxr8NcC-gYaxti-pG3OWW6Ys9atlQz7Ek0srvHYz9XFjLPaOPMeaIxQGOAZ7zub255YAJmQfu2VVb24-6dWfEh9cDsv_ODliXy3w6M8YUa6xxEADUHiRtu7gt15D-eLONp0tPvlZwZMJKUaxBAX41EgOd7TiPa1st3MXhDwKXQLGij0IbxHdljdW4ijmCICMY4rcPI5EjsVBg0f3549Se5RK_bImDh8_VVxmrYfd9DldKzQdxVGkAMzFjkUbuhY8WRAzs3bOnS3aFE2f_9-VYiTy31Nn7cGtFYh74f6GXq_NwdFH2NwXrZvbN-YwB&back=https%3A%2F%2F11231data.com%2Fdownload%2FwbaKAX
